@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-01 21:23:32 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-02 14:36:33 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
 
@@ -8,7 +8,7 @@ Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](ht
 
 The skill now covers WordPress themes as well as plugins, with Theme Check; theme releases on WordPress.org are not covered yet. Next: a plugin started from scratch.
 
-Updated: 2026-12-01 22:23:04 +0100
+Updated: 2026-12-02 15:36:03 +0100
 
 ### [CampTix Badge Designer](https://github.com/nilovelez/camptix-badge-designer)
 
