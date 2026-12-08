@@ -1,14 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-08 19:35:20 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-08 22:04:44 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
 
 ### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
 
-Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is released on GitHub. Next: upload it to the WordPress.org theme directory, where 3.3 is live.
+Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is released on GitHub and uploaded to the WordPress.org theme directory, where it goes live after a six-hour delay.
 
-Updated: 2026-12-08 18:58:30 +0100
+Updated: 2026-12-08 22:42:59 +0100
 
 ### [wp-agentic-workflow](https://github.com/nilovelez/wp-agentic-workflow)
 
