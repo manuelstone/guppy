@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-02 14:36:33 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-08 19:35:20 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
+
+Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is released on GitHub. Next: upload it to the WordPress.org theme directory, where 3.3 is live.
+
+Updated: 2026-12-08 18:58:30 +0100
 
 ### [wp-agentic-workflow](https://github.com/nilovelez/wp-agentic-workflow)
 
@@ -21,12 +27,6 @@ Updated: 2026-11-26 17:33:10 +0100
 Version 5.4 (PHP 8.2+, tested up to WordPress 7.1) is on WordPress.org, and the plugin website is live at machete.nilovelez.com on GitHub Pages. Next: update the Live Preview blueprint.
 
 Updated: 2026-11-19 22:45:43 +0100
-
-### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
-
-Version 3.3 is live on WordPress.org. Version 4.0 (editor and page builder support) is a GitHub pre-release in testing, then goes to the theme directory.
-
-Updated: 2026-11-16 13:00:57 +0100
 
 ### [nilovelez.com](https://github.com/nilovelez/nilovelez)
 
