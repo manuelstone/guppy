@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-08 22:04:44 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-10 18:24:35 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Pixi16](https://github.com/nilovelez/pixi16)
+
+Version 1 of the pixi format is specified and the editor UI is being designed. Next is a plain JavaScript prototype of the editor.
+
+Updated: 2026-12-10 19:22:46 +0100
 
 ### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
 
