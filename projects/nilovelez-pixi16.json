@@ -1,0 +1,12 @@
+{
+  "id": "nilovelez-pixi16",
+  "title": "Pixi16",
+  "description": "Web app for drawing 16×16 icons called pixis, collecting them and sharing them by QR code or NFC tag with the icon data inside.",
+  "status": "active",
+  "status_text": "Version 1 of the pixi format is specified and the editor UI is being designed. Next is a plain JavaScript prototype of the editor.",
+  "last_update": "2026-12-10 19:22:46 +0100",
+  "last_update_unix": 1796926966,
+  "url": "https://github.com/nilovelez/pixi16",
+  "status_url": "https://raw.githubusercontent.com/nilovelez/pixi16/main/guppy/STATUS.md",
+  "icon": null
+}
