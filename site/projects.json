@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18 11:07:48 +0000",
-  "generated_unix": 1797592068,
+  "generated": "2026-12-18 11:22:19 +0000",
+  "generated_unix": 1797592939,
   "projects": [
     {
       "id": "nilovelez-camptix-badge-designer",
@@ -168,7 +168,7 @@
       "last_update_unix": 1797591989,
       "url": "https://github.com/nilovelez/slack-recorder",
       "status_url": "https://raw.githubusercontent.com/nilovelez/slack-recorder/main/guppy/STATUS.md",
-      "icon": null
+      "icon": "https://raw.githubusercontent.com/nilovelez/slack-recorder/main/assets/icon-128.png"
     },
     {
       "id": "nilovelez-wp-agentic-workflow",
