@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-10 18:24:35 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-18 11:07:48 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Slack Recorder](https://github.com/nilovelez/slack-recorder)
+
+Composition and recording work in Chrome (version 0.2.3). Next: Phase 3, making it safe and simple for non-technical organizers.
+
+Updated: 2026-12-18 12:06:29 +0100
 
 ### [Pixi16](https://github.com/nilovelez/pixi16)
 

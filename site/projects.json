@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10 18:24:35 +0000",
-  "generated_unix": 1796927075,
+  "generated": "2026-12-18 11:07:48 +0000",
+  "generated_unix": 1797592068,
   "projects": [
     {
       "id": "nilovelez-camptix-badge-designer",
@@ -157,6 +157,18 @@
       "url": "https://github.com/nilovelez/quevedo",
       "status_url": "https://raw.githubusercontent.com/nilovelez/quevedo/master/guppy/STATUS.md",
       "icon": "https://ps.w.org/quevedo/assets/icon-128x128.png"
+    },
+    {
+      "id": "nilovelez-slack-recorder",
+      "title": "Slack Recorder",
+      "description": "Chrome extension that records Slack huddles as one automatically composed video, so WordPress meetup groups can record without editing.",
+      "status": "active",
+      "status_text": "Composition and recording work in Chrome (version 0.2.3). Next: Phase 3, making it safe and simple for non-technical organizers.",
+      "last_update": "2026-12-18 12:06:29 +0100",
+      "last_update_unix": 1797591989,
+      "url": "https://github.com/nilovelez/slack-recorder",
+      "status_url": "https://raw.githubusercontent.com/nilovelez/slack-recorder/main/guppy/STATUS.md",
+      "icon": null
     },
     {
       "id": "nilovelez-wp-agentic-workflow",
