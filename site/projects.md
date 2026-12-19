@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-19 09:36:45 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-19 11:58:29 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -8,7 +8,7 @@ Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](ht
 
 Waiting for Google's Chrome Web Store review of version 1.0.0, submitted as unlisted. Next: a WordPress meetup group tries it, then it goes public.
 
-Updated: 2026-12-19 10:35:46 +0100
+Updated: 2026-12-19 12:57:17 +0100
 
 ## Active
 
