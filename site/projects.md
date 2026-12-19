@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-19 19:36:49 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-19 20:39:04 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -88,7 +88,7 @@ Updated: 2026-10-18 22:24:51 +0200
 
 ### [Classic Honeypot for CF7](https://github.com/nilovelez/classic-honeypot-for-cf7)
 
-Version 1.0.2, tested with WordPress 7.1.4 and Contact Form 7 6.2.4.1, is published on WordPress.org and GitHub. No work in progress; maintenance on demand.
+Version 1.0.3, tested with WordPress 7.2 and Contact Form 7 6.2.6 and requiring PHP 8.2, is published on WordPress.org and GitHub. Maintenance on demand.
 
 Updated: 2026-10-30 11:45:01 +0100
 

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19 19:36:49 +0000",
-  "generated_unix": 1797709009,
+  "generated": "2026-12-19 20:39:04 +0000",
+  "generated_unix": 1797712744,
   "projects": [
     {
       "id": "nilovelez-camptix-badge-designer",
@@ -19,7 +19,7 @@
       "title": "Classic Honeypot for CF7",
       "description": "Ad-free GPL fork of the Honeypot for Contact Form 7 WordPress plugin, based on version 2.1.1.",
       "status": "inactive",
-      "status_text": "Version 1.0.2, tested with WordPress 7.1.4 and Contact Form 7 6.2.4.1, is published on WordPress.org and GitHub. No work in progress; maintenance on demand.",
+      "status_text": "Version 1.0.3, tested with WordPress 7.2 and Contact Form 7 6.2.6 and requiring PHP 8.2, is published on WordPress.org and GitHub. Maintenance on demand.",
       "last_update": "2026-10-30 11:45:01 +0100",
       "last_update_unix": 1793357101,
       "url": "https://github.com/nilovelez/classic-honeypot-for-cf7",
