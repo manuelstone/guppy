@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-19 20:39:04 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-19 21:40:03 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -11,6 +11,12 @@ Waiting for Google's Chrome Web Store review of version 1.0.0 (unlisted). Meanwh
 Updated: 2026-12-19 20:36:08 +0100
 
 ## Active
+
+### [Machete](https://github.com/nilovelez/machete)
+
+Version 5.4.1 (tested up to WordPress 7.2, admin without jQuery) is ready and about to be released on WordPress.org. Next: update the Live Preview blueprint.
+
+Updated: 2026-12-19 22:38:59 +0100
 
 ### [Pixi16](https://github.com/nilovelez/pixi16)
 
@@ -35,12 +41,6 @@ Updated: 2026-12-02 15:36:03 +0100
 Call for testing closed. WordCamp.org agreed to run it as a standalone plugin from the WordPress.org directory. Next: make it work without CampTix too, before publishing.
 
 Updated: 2026-11-26 17:33:10 +0100
-
-### [Machete](https://github.com/nilovelez/machete)
-
-Version 5.4 (PHP 8.2+, tested up to WordPress 7.1) is on WordPress.org, and the plugin website is live at machete.nilovelez.com on GitHub Pages. Next: update the Live Preview blueprint.
-
-Updated: 2026-11-19 22:45:43 +0100
 
 ### [nilovelez.com](https://github.com/nilovelez/nilovelez)
 
