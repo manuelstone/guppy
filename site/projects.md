@@ -1,16 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-20 11:10:07 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-20 18:25:06 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
-## Blocked
+## Active
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
-Waiting for Google's Chrome Web Store review of version 1.0.0 (unlisted). Meanwhile in real beta use; fixes from the Windows tests are ready for 1.0.1.
+Version 1.0.0 is live on the Chrome Web Store (unlisted). Next: upload 1.0.1 with the Windows test fixes, gather beta feedback, then go public.
 
-Updated: 2026-12-19 20:36:08 +0100
-
-## Active
+Updated: 2026-12-20 19:24:23 +0100
 
 ### [Machete](https://github.com/nilovelez/machete)
 
