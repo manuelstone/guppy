@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-19 21:40:03 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-20 11:10:07 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -14,9 +14,9 @@ Updated: 2026-12-19 20:36:08 +0100
 
 ### [Machete](https://github.com/nilovelez/machete)
 
-Version 5.4.1 (tested up to WordPress 7.2, admin without jQuery) is ready and about to be released on WordPress.org. Next: update the Live Preview blueprint.
+Version 5.4.1 (tested up to WordPress 7.2, admin without jQuery) is on WordPress.org. Next: update the Live Preview blueprint.
 
-Updated: 2026-12-19 22:38:59 +0100
+Updated: 2026-12-20 12:09:18 +0100
 
 ### [Pixi16](https://github.com/nilovelez/pixi16)
 
