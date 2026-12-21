@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-21 09:42:59 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-21 21:11:10 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Pixi16](https://github.com/nilovelez/pixi16)
+
+The pixi format, the design system and the first version of the WordPress block theme are done. Next is defining the milestones of the plugin that adds the functionality.
+
+Updated: 2026-12-21 22:10:20 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
@@ -15,12 +21,6 @@ Updated: 2026-12-21 10:41:20 +0100
 Version 5.4.1 (tested up to WordPress 7.2, admin without jQuery) is on WordPress.org. Next: update the Live Preview blueprint.
 
 Updated: 2026-12-20 12:09:18 +0100
-
-### [Pixi16](https://github.com/nilovelez/pixi16)
-
-Version 1 of the pixi format is specified and the editor UI is being designed. Next is a plain JavaScript prototype of the editor.
-
-Updated: 2026-12-10 19:22:46 +0100
 
 ### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
 

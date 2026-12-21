@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21 09:42:59 +0000",
-  "generated_unix": 1797846179,
+  "generated": "2026-12-21 21:11:10 +0000",
+  "generated_unix": 1797887470,
   "projects": [
     {
       "id": "nilovelez-camptix-badge-designer",
@@ -139,9 +139,9 @@
       "title": "Pixi16",
       "description": "Web app for drawing 16×16 icons called pixis, collecting them and sharing them by QR code or NFC tag with the icon data inside.",
       "status": "active",
-      "status_text": "Version 1 of the pixi format is specified and the editor UI is being designed. Next is a plain JavaScript prototype of the editor.",
-      "last_update": "2026-12-10 19:22:46 +0100",
-      "last_update_unix": 1796926966,
+      "status_text": "The pixi format, the design system and the first version of the WordPress block theme are done. Next is defining the milestones of the plugin that adds the functionality.",
+      "last_update": "2026-12-21 22:10:20 +0100",
+      "last_update_unix": 1797887420,
       "url": "https://github.com/nilovelez/pixi16",
       "status_url": "https://raw.githubusercontent.com/nilovelez/pixi16/main/guppy/STATUS.md",
       "icon": null
