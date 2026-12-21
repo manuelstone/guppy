@@ -1,14 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-20 18:53:19 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-21 09:42:59 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
-Version 1.0.1 is live on the Chrome Web Store (unlisted) and in real beta use. Next: a WordPress meetup group tries it, then it goes public.
+Version 1.0.1 is live on the Chrome Web Store (unlisted). A bilingual landing page is ready for GitHub Pages; next: real screenshots, a meetup trial, then public.
 
-Updated: 2026-12-20 19:52:43 +0100
+Updated: 2026-12-21 10:41:20 +0100
 
 ### [Machete](https://github.com/nilovelez/machete)
 
