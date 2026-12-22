@@ -1,20 +1,20 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 13:15:13 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 13:20:50 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
+
+Version 1.0.0 is ready, for sites with CampTix or with a CSV file of attendees. Next: final icon and submission to the WordPress.org plugin directory for review.
+
+Updated: 2026-12-22 13:59:07 +0100
 
 ### [Machete](https://github.com/nilovelez/machete)
 
 Version 5.4.1 (tested up to WordPress 7.2, admin without jQuery) is on WordPress.org; its icons work with the new WordPress 7.2 SVG admin icons. Next: update the Live Preview blueprint.
 
 Updated: 2026-12-22 13:31:05 +0100
-
-### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
-
-Renamed from CampTix Badge Designer. Works with CampTix or a CSV file, with a default badge design. Next: prepare version 1.0.0 for review in the WordPress.org directory.
-
-Updated: 2026-12-22 13:15:29 +0100
 
 ### [Pixi16](https://github.com/nilovelez/pixi16)
 
