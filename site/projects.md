@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-21 21:11:10 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 12:18:40 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
+
+Renamed from CampTix Badge Designer. Works with CampTix or a CSV file, with a default badge design. Next: prepare version 1.0.0 for review in the WordPress.org directory.
+
+Updated: 2026-12-22 13:15:29 +0100
 
 ### [Pixi16](https://github.com/nilovelez/pixi16)
 
