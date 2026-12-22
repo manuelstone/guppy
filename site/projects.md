@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 12:29:07 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 12:35:27 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Machete](https://github.com/nilovelez/machete)
+
+Version 5.4.1 (tested up to WordPress 7.2, admin without jQuery) is on WordPress.org; its icons work with the new WordPress 7.2 SVG admin icons. Next: update the Live Preview blueprint.
+
+Updated: 2026-12-22 13:31:05 +0100
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
@@ -21,12 +27,6 @@ Updated: 2026-12-21 22:10:20 +0100
 Version 1.0.1 is live on the Chrome Web Store (unlisted). A bilingual landing page is ready for GitHub Pages; next: real screenshots, a meetup trial, then public.
 
 Updated: 2026-12-21 10:41:20 +0100
-
-### [Machete](https://github.com/nilovelez/machete)
-
-Version 5.4.1 (tested up to WordPress 7.2, admin without jQuery) is on WordPress.org. Next: update the Live Preview blueprint.
-
-Updated: 2026-12-20 12:09:18 +0100
 
 ### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
 
