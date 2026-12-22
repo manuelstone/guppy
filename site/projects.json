@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22 12:35:27 +0000",
-  "generated_unix": 1797942927,
+  "generated": "2026-12-22 13:15:13 +0000",
+  "generated_unix": 1797945313,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -72,7 +72,7 @@
       "last_update_unix": 1796766179,
       "url": "https://github.com/nilovelez/intentionally-blank",
       "status_url": "https://raw.githubusercontent.com/nilovelez/intentionally-blank/master/guppy/STATUS.md",
-      "icon": null
+      "icon": "https://raw.githubusercontent.com/nilovelez/intentionally-blank/master/docs/icon-128.png"
     },
     {
       "id": "nilovelez-ladyqr",
