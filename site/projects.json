@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22 13:20:50 +0000",
-  "generated_unix": 1797945650,
+  "generated": "2026-12-22 16:12:57 +0000",
+  "generated_unix": 1797955977,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -36,7 +36,7 @@
       "last_update_unix": 1797944347,
       "url": "https://github.com/nilovelez/event-badge-designer",
       "status_url": "https://raw.githubusercontent.com/nilovelez/event-badge-designer/main/guppy/STATUS.md",
-      "icon": null
+      "icon": "https://raw.githubusercontent.com/nilovelez/event-badge-designer/main/assets/icon-128x128.png"
     },
     {
       "id": "nilovelez-flypad-keepalive",
