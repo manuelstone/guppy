@@ -1,14 +1,8 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 22:17:43 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 22:23:35 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
-
-### [PDF Diva](https://github.com/nilovelez/pdf-diva)
-
-PDF Diva 1.5.1 is out on GitHub and the Microsoft Store. Maintenance continues; Electron hasn't answered the request for full screen on a given display yet.
-
-Updated: 2026-12-22 23:16:48 +0100
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
@@ -83,6 +77,12 @@ Version 1.5 is published in the WordPress.org plugin directory, requiring PHP 8.
 Updated: 2026-10-18 22:24:51 +0200
 
 ## Inactive
+
+### [PDF Diva](https://github.com/nilovelez/pdf-diva)
+
+PDF Diva 1.5.1 is out on GitHub and the Microsoft Store. Paused by choice: maintenance only, picked up again when Windows, macOS or Electron need it.
+
+Updated: 2026-12-22 23:22:38 +0100
 
 ### [Classic Honeypot for CF7](https://github.com/nilovelez/classic-honeypot-for-cf7)
 
