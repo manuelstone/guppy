@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 16:22:38 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 22:17:43 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [PDF Diva](https://github.com/nilovelez/pdf-diva)
+
+PDF Diva 1.5.1 is out on GitHub and the Microsoft Store. Maintenance continues; Electron hasn't answered the request for full screen on a given display yet.
+
+Updated: 2026-12-22 23:16:48 +0100
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
@@ -45,12 +51,6 @@ Updated: 2026-12-02 15:36:03 +0100
 Career timeline (17 positions from LinkedIn) is written and reviewed. Next: the event posts of the photo section, newest first, then bio, social accounts and projects.
 
 Updated: 2026-11-15 10:37:32 +0100
-
-### [PDF Diva](https://github.com/nilovelez/pdf-diva)
-
-PDF Diva 1.5.1 is out on GitHub and the Microsoft Store; on Linux it now runs on Wayland. Next: study a patch to Electron to put each window on its display under Wayland.
-
-Updated: 2026-11-12 17:12:56 +0100
 
 ### [Cockatiel](https://github.com/nilovelez/live-captions)
 
