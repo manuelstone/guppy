@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-23 10:05:00 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-23 11:43:01 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
+
+Version 1.0.0 is finished and tested in browsers and on paper, with its directory images, readme and guide. Next: the final zip and the submission to the WordPress.org plugin directory.
+
+Updated: 2026-12-23 12:28:01 +0100
 
 ### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
 
@@ -15,12 +21,6 @@ Updated: 2026-12-23 11:03:58 +0100
 Version 1.5 is published in the WordPress.org plugin directory. A remake as a word processor for WordPress has a working prototype of the editor; next, the writing stage and the list of texts.
 
 Updated: 2026-12-23 10:56:15 +0100
-
-### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
-
-Version 1.0.0 is ready, for sites with CampTix or with a CSV file of attendees. Next: final icon and submission to the WordPress.org plugin directory for review.
-
-Updated: 2026-12-22 13:59:07 +0100
 
 ### [Machete](https://github.com/nilovelez/machete)
 
