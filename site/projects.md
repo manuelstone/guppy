@@ -1,14 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-23 00:27:23 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-23 09:58:23 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
-Version 1.5 is published in the WordPress.org plugin directory. Now designing a remake as a word processor for WordPress; next, settling the open design questions.
+Version 1.5 is published in the WordPress.org plugin directory. A remake as a word processor for WordPress has a working prototype of the editor; next, the writing stage and the list of texts.
 
-Updated: 2026-12-23 01:13:42 +0100
+Updated: 2026-12-23 10:56:15 +0100
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
