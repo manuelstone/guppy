@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-22 22:23:35 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-23 00:27:23 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Quevedo](https://github.com/nilovelez/quevedo)
+
+Version 1.5 is published in the WordPress.org plugin directory. Now designing a remake as a word processor for WordPress; next, settling the open design questions.
+
+Updated: 2026-12-23 01:13:42 +0100
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
@@ -69,12 +75,6 @@ Updated: 2026-11-04 15:57:24 +0100
 LadyQR 1.2.0 is published on GitHub. The press kit has its BrandScript and development moved to a Mac with a regenerable test environment. Next: the backlog, such as the encoder as a library.
 
 Updated: 2026-11-04 09:36:14 +0100
-
-### [Quevedo](https://github.com/nilovelez/quevedo)
-
-Version 1.5 is published in the WordPress.org plugin directory, requiring PHP 8.2 and tested up to WordPress 7.1. No work in progress.
-
-Updated: 2026-10-18 22:24:51 +0200
 
 ## Inactive
 
