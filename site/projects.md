@@ -1,6 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-23 12:03:50 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-23 13:34:41 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+
+## Blocked
+
+### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
+
+Waiting for the WordPress.org Plugins team to review version 1.0.0, submitted to the plugin directory on 2026-12-23. Next: publish it there once approved.
+
+Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
 
@@ -9,12 +17,6 @@ Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](ht
 Version 1.5 is on WordPress.org. A remake as a word processor for WordPress has a working prototype with the editor, the writing stage and the list of texts; next, trying it with real writing.
 
 Updated: 2026-12-23 12:59:52 +0100
-
-### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
-
-Version 1.0.0 is finished and tested in browsers and on paper, with its directory images, readme and guide. Next: the final zip and the submission to the WordPress.org plugin directory.
-
-Updated: 2026-12-23 12:28:01 +0100
 
 ### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
 
