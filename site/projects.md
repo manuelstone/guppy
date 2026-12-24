@@ -1,8 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 18:57:32 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 19:32:02 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
+
+### [Quevedo](https://github.com/nilovelez/quevedo)
+
+Waiting for WordPress.org to release the version 2.0 package and load its new strings for translation. Version 2.0 is already published; next, translating it into Spanish.
+
+Updated: 2026-12-24 20:31:11 +0100
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
@@ -11,12 +17,6 @@ Waiting for the WordPress.org Plugins team to review version 1.0.0, submitted to
 Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
-
-### [Quevedo](https://github.com/nilovelez/quevedo)
-
-Version 2.0 is on WordPress.org: Quevedo is now a word processor for WordPress, a writing stage before the block editor. Next: the Spanish translation, a guide, and a video.
-
-Updated: 2026-12-24 19:51:40 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
