@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 22:43:56 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 23:44:47 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -20,9 +20,9 @@ Updated: 2026-12-23 14:33:26 +0100
 
 ### [Machete Social Share Block](https://github.com/nilovelez/machete-share-block)
 
-Version 0.1.1 is published on WordPress.org. Working towards 1.0: sharing fixes are done but not released; next is designing the button look and colors, then network selection and sorting.
+Version 0.1.1 is published on WordPress.org. Working towards 1.0: icon-only buttons and custom colors are built, not released; next is a proposal for choosing and sorting the networks.
 
-Updated: 2026-12-24 23:42:46 +0100
+Updated: 2026-12-25 00:43:54 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
