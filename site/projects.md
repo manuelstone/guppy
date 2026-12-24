@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-23 13:34:41 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 09:09:38 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -11,6 +11,12 @@ Waiting for the WordPress.org Plugins team to review version 1.0.0, submitted to
 Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
+
+### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
+
+Version 1.0.1 is on the Chrome Web Store (unlisted) and the website is live in English and Spanish. Next: real screenshots, a meetup trial, then public.
+
+Updated: 2026-12-24 10:07:49 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
@@ -35,12 +41,6 @@ Updated: 2026-12-22 13:31:05 +0100
 The pixi format, the design system and the first version of the WordPress block theme are done. Next is defining the milestones of the plugin that adds the functionality.
 
 Updated: 2026-12-21 22:10:20 +0100
-
-### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
-
-Version 1.0.1 is live on the Chrome Web Store (unlisted). A bilingual landing page is ready for GitHub Pages; next: real screenshots, a meetup trial, then public.
-
-Updated: 2026-12-21 10:41:20 +0100
 
 ### [wp-agentic-workflow](https://github.com/nilovelez/wp-agentic-workflow)
 
