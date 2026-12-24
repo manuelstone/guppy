@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 16:07:11 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 17:49:24 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -12,17 +12,17 @@ Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
 
+### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
+
+Version 1.0.1 is on the Chrome Web Store (unlisted) and the website, now with real video, is live in English and Spanish. Next: a meetup group tries it, then the listing goes public.
+
+Updated: 2026-12-24 18:46:38 +0100
+
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
 Version 2.0, which turns Quevedo into a word processor for WordPress, is finished, tested, and on GitHub. Next: publishing it on WordPress.org, where the current version is 1.5.
 
 Updated: 2026-12-24 17:05:34 +0100
-
-### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
-
-Version 1.0.1 is on the Chrome Web Store (unlisted) and the website is live in English and Spanish. Next: video loops for the website, a meetup trial, then public.
-
-Updated: 2026-12-24 11:34:22 +0100
 
 ### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
 
