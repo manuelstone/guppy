@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 21:25:41 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 21:31:10 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -20,9 +20,9 @@ Updated: 2026-12-23 14:33:26 +0100
 
 ### [Machete Social Share Block](https://github.com/nilovelez/machete-share-block)
 
-Version 0.1.1 is ready and tested with WordPress 7.2: LinkedIn link fix and minified files. Next: publish it on WordPress.org, where 0.1.0 is the current version.
+Version 0.1.1, a cleanup release tested with WordPress 7.2, is published on WordPress.org. Next: plan the integration with the Machete plugin.
 
-Updated: 2026-12-24 22:24:19 +0100
+Updated: 2026-12-24 22:30:11 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
