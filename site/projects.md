@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 09:09:38 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 09:33:11 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -14,9 +14,9 @@ Updated: 2026-12-23 14:33:26 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
-Version 1.0.1 is on the Chrome Web Store (unlisted) and the website is live in English and Spanish. Next: real screenshots, a meetup trial, then public.
+Version 1.0.1 is on the Chrome Web Store (unlisted) and the website is live in English and Spanish. Next: video loops for the website, a meetup trial, then public.
 
-Updated: 2026-12-24 10:07:49 +0100
+Updated: 2026-12-24 10:32:45 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
