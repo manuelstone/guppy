@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24 19:32:02 +0000",
-  "generated_unix": 1798140722,
+  "generated": "2026-12-24 19:53:08 +0000",
+  "generated_unix": 1798141988,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -138,10 +138,10 @@
       "id": "nilovelez-pixi16",
       "title": "Pixi16",
       "description": "Web app for drawing 16×16 icons called pixis, collecting them and sharing them by QR code or NFC tag with the icon data inside.",
-      "status": "active",
-      "status_text": "The pixi format, the design system and the first version of the WordPress block theme are done. Next is defining the milestones of the plugin that adds the functionality.",
-      "last_update": "2026-12-21 22:10:20 +0100",
-      "last_update_unix": 1797887420,
+      "status": "archived",
+      "status_text": "Stopped by Nilo. The pixi format, the design system and a first WordPress block theme are done; the plugin was never started. No further work is planned.",
+      "last_update": "2026-12-24 20:52:30 +0100",
+      "last_update_unix": 1798141950,
       "url": "https://github.com/nilovelez/pixi16",
       "status_url": "https://raw.githubusercontent.com/nilovelez/pixi16/main/guppy/STATUS.md",
       "icon": null

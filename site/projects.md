@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 19:32:02 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 19:53:08 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -35,12 +35,6 @@ Updated: 2026-12-23 11:03:58 +0100
 Version 5.4.1 (tested up to WordPress 7.2, admin without jQuery) is on WordPress.org; its icons work with the new WordPress 7.2 SVG admin icons. Next: update the Live Preview blueprint.
 
 Updated: 2026-12-22 13:31:05 +0100
-
-### [Pixi16](https://github.com/nilovelez/pixi16)
-
-The pixi format, the design system and the first version of the WordPress block theme are done. Next is defining the milestones of the plugin that adds the functionality.
-
-Updated: 2026-12-21 22:10:20 +0100
 
 ### [wp-agentic-workflow](https://github.com/nilovelez/wp-agentic-workflow)
 
@@ -93,6 +87,12 @@ Version 1.0.3, tested with WordPress 7.2 and Contact Form 7 6.2.6 and requiring 
 Updated: 2026-10-30 11:45:01 +0100
 
 ## Archived
+
+### [Pixi16](https://github.com/nilovelez/pixi16)
+
+Stopped by Nilo. The pixi format, the design system and a first WordPress block theme are done; the plugin was never started. No further work is planned.
+
+Updated: 2026-12-24 20:52:30 +0100
 
 ### [Flypad Keepalive](https://github.com/nilovelez/flypad-keepalive)
 
