@@ -3,9 +3,9 @@
   "title": "Machete Social Share Block",
   "description": "WordPress block that lets visitors share your content on Facebook, X, LinkedIn, WhatsApp and Pinterest.",
   "status": "active",
-  "status_text": "Version 0.1.0 is published on WordPress.org. Development has moved from SVN to GitHub; next: recover the block sources and plan the next version.",
-  "last_update": "2026-12-24 22:07:18 +0100",
-  "last_update_unix": 1798146438,
+  "status_text": "Version 0.1.0 is published on WordPress.org. The block sources and development setup are now on GitHub; next: plan the fixes for the next version.",
+  "last_update": "2026-12-24 22:19:02 +0100",
+  "last_update_unix": 1798147142,
   "url": "https://github.com/nilovelez/machete-share-block",
   "status_url": "https://raw.githubusercontent.com/nilovelez/machete-share-block/main/guppy/STATUS.md",
   "icon": "https://ps.w.org/machete-share-block/assets/icon-128x128.png"
