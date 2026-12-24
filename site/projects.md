@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 18:30:54 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-24 18:52:28 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -12,17 +12,17 @@ Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
 
+### [Quevedo](https://github.com/nilovelez/quevedo)
+
+Version 2.0 is on WordPress.org: Quevedo is now a word processor for WordPress, a writing stage before the block editor. Next: the Spanish translation, a guide, and a video.
+
+Updated: 2026-12-24 19:51:40 +0100
+
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
 Version 1.0.1 is on the Chrome Web Store (unlisted) and the website, now with real video, is live in English and Spanish. Next: a WordPress group tries it, then the listing goes public.
 
 Updated: 2026-12-24 19:08:30 +0100
-
-### [Quevedo](https://github.com/nilovelez/quevedo)
-
-Version 2.0, which turns Quevedo into a word processor for WordPress, is finished, tested, and on GitHub. Next: publishing it on WordPress.org, where the current version is 1.5.
-
-Updated: 2026-12-24 17:05:34 +0100
 
 ### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
 
