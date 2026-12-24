@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24 21:49:28 +0000",
-  "generated_unix": 1798148968,
+  "generated": "2026-12-24 22:43:56 +0000",
+  "generated_unix": 1798152236,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -115,9 +115,9 @@
       "title": "Machete Social Share Block",
       "description": "WordPress block that lets visitors share your content on Facebook, X, LinkedIn, WhatsApp and Pinterest.",
       "status": "active",
-      "status_text": "Version 0.1.1 is published on WordPress.org. Working towards 1.0: sharing inside post loops and templates is fixed; next: choose and build the new features.",
-      "last_update": "2026-12-24 22:48:09 +0100",
-      "last_update_unix": 1798148889,
+      "status_text": "Version 0.1.1 is published on WordPress.org. Working towards 1.0: sharing fixes are done but not released; next is designing the button look and colors, then network selection and sorting.",
+      "last_update": "2026-12-24 23:42:46 +0100",
+      "last_update_unix": 1798152166,
       "url": "https://github.com/nilovelez/machete-share-block",
       "status_url": "https://raw.githubusercontent.com/nilovelez/machete-share-block/main/guppy/STATUS.md",
       "icon": "https://ps.w.org/machete-share-block/assets/icon-128x128.png"
