@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24 19:53:08 +0000",
-  "generated_unix": 1798141988,
+  "generated": "2026-12-24 21:08:17 +0000",
+  "generated_unix": 1798146497,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -109,6 +109,18 @@
       "url": "https://github.com/nilovelez/machete",
       "status_url": "https://raw.githubusercontent.com/nilovelez/machete/master/guppy/STATUS.md",
       "icon": "https://ps.w.org/machete/assets/icon-128x128.png"
+    },
+    {
+      "id": "nilovelez-machete-share-block",
+      "title": "Machete Social Share Block",
+      "description": "WordPress block that lets visitors share your content on Facebook, X, LinkedIn, WhatsApp and Pinterest.",
+      "status": "active",
+      "status_text": "Version 0.1.0 is published on WordPress.org. Development has moved from SVN to GitHub; next: recover the block sources and plan the next version.",
+      "last_update": "2026-12-24 22:07:18 +0100",
+      "last_update_unix": 1798146438,
+      "url": "https://github.com/nilovelez/machete-share-block",
+      "status_url": "https://raw.githubusercontent.com/nilovelez/machete-share-block/main/guppy/STATUS.md",
+      "icon": "https://ps.w.org/machete-share-block/assets/icon-128x128.png"
     },
     {
       "id": "nilovelez-nilovelez",
