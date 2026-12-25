@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 10:40:21 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 11:24:51 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -11,6 +11,12 @@ Waiting for the WordPress.org Plugins team to review version 1.0.0, submitted to
 Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
+
+### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
+
+Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is live in the WordPress.org theme directory. The new theme description ships with the next version.
+
+Updated: 2026-12-25 12:19:07 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
@@ -23,12 +29,6 @@ Updated: 2026-12-25 11:39:00 +0100
 Version 1.0.1 is on the Chrome Web Store (unlisted) and the website, now with real video, is live in English and Spanish. Next: a WordPress group tries it, then the listing goes public.
 
 Updated: 2026-12-24 19:08:30 +0100
-
-### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
-
-Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is live in the WordPress.org theme directory. Next: rewrite the theme description for a later release.
-
-Updated: 2026-12-23 11:03:58 +0100
 
 ### [Machete](https://github.com/nilovelez/machete)
 

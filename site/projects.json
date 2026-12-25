@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25 10:40:21 +0000",
-  "generated_unix": 1798195221,
+  "generated": "2026-12-25 11:24:51 +0000",
+  "generated_unix": 1798197891,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -67,9 +67,9 @@
       "title": "Intentionally Blank",
       "description": "This WordPress theme does as little as possible, on purpose.",
       "status": "active",
-      "status_text": "Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is live in the WordPress.org theme directory. Next: rewrite the theme description for a later release.",
-      "last_update": "2026-12-23 11:03:58 +0100",
-      "last_update_unix": 1798020238,
+      "status_text": "Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is live in the WordPress.org theme directory. The new theme description ships with the next version.",
+      "last_update": "2026-12-25 12:19:07 +0100",
+      "last_update_unix": 1798197547,
       "url": "https://github.com/nilovelez/intentionally-blank",
       "status_url": "https://raw.githubusercontent.com/nilovelez/intentionally-blank/master/guppy/STATUS.md",
       "icon": "https://raw.githubusercontent.com/nilovelez/intentionally-blank/master/docs/icon-128.png"
