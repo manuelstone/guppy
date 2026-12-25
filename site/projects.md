@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 15:12:40 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 15:21:01 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -14,9 +14,9 @@ Updated: 2026-12-23 14:33:26 +0100
 
 ### [APS-C Crop Calculator](https://github.com/nilovelez/apsc-crop)
 
-Version 1.3 is published on WordPress.org and works on WordPress 7.2. A code review found issues to fix in a maintenance release, not started yet.
+Version 1.3.1, a maintenance release, is finished and tested on WordPress 7.2. Next: publish it on WordPress.org, where the current version is 1.3.
 
-Updated: 2026-12-25 15:52:13 +0100
+Updated: 2026-12-25 15:58:39 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
