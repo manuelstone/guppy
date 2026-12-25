@@ -23,9 +23,12 @@
           <a href="./" aria-current="page">Plugins <span id="n-plugins"></span></a>
         </nav>
         <span class="stamp" id="stamp">Loading…</span>
+        <button class="tool" id="search-toggle" type="button" title="Search" aria-label="Search" aria-expanded="false" aria-controls="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/></svg>
+        </button>
       </header>
-      <div class="search">
-        <input id="q" type="search" placeholder="Search your plugins" autocomplete="off" aria-label="Search plugins">
+      <div class="search" id="search">
+        <div><input id="q" type="search" placeholder="Search your plugins" autocomplete="off" aria-label="Search plugins"></div>
       </div>
       <div class="body">
         <div class="plugins" id="items"></div>

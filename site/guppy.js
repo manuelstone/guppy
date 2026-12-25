@@ -72,7 +72,17 @@ window.guppy = (() => {
       }
     }
 
+    // The search band is collapsed until asked for. Closing it clears the search, so no filter stays hidden.
     const q = $('q');
+    const toggle = $('search-toggle');
+    function openSearch(open) {
+      $('search').classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      if (open) return q.focus();
+      q.value = '';
+      render();
+    }
+    toggle.addEventListener('click', () => openSearch(toggle.getAttribute('aria-expanded') !== 'true'));
     q.addEventListener('input', render);
     q.addEventListener('keydown', (e) => {
       if (e.key === 'Enter') {
@@ -80,14 +90,14 @@ window.guppy = (() => {
         if (first) location.href = first.href;
       }
       if (e.key === 'Escape') {
-        q.value = '';
-        render();
+        openSearch(false);
+        toggle.focus();
       }
     });
-    // Typing anywhere starts a search.
+    // Typing anywhere starts a search, except the space bar, which scrolls the page or presses a button.
     document.addEventListener('keydown', (e) => {
-      if (e.target.matches('input, textarea') || e.metaKey || e.ctrlKey || e.altKey || e.key.length !== 1) return;
-      q.focus();
+      if (e.target.matches('input, textarea') || e.metaKey || e.ctrlKey || e.altKey || e.key.length !== 1 || e.key === ' ') return;
+      openSearch(true);
     });
 
     load();
