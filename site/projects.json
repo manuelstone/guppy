@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25 12:42:34 +0000",
-  "generated_unix": 1798202554,
+  "generated": "2026-12-25 12:43:18 +0000",
+  "generated_unix": 1798202598,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -24,7 +24,8 @@
       "last_update_unix": 1793804244,
       "url": "https://github.com/nilovelez/cute-wp-badges",
       "status_url": "https://raw.githubusercontent.com/nilovelez/cute-wp-badges/main/guppy/STATUS.md",
-      "icon": null
+      "icon": null,
+      "type": "wordpress-plugin"
     },
     {
       "id": "nilovelez-event-badge-designer",
@@ -36,7 +37,8 @@
       "last_update_unix": 1798032806,
       "url": "https://github.com/nilovelez/event-badge-designer",
       "status_url": "https://raw.githubusercontent.com/nilovelez/event-badge-designer/main/guppy/STATUS.md",
-      "icon": "https://raw.githubusercontent.com/nilovelez/event-badge-designer/main/assets/icon-128x128.png"
+      "icon": "https://raw.githubusercontent.com/nilovelez/event-badge-designer/main/assets/icon-128x128.png",
+      "type": "wordpress-plugin"
     },
     {
       "id": "nilovelez-flypad-keepalive",
@@ -60,7 +62,8 @@
       "last_update_unix": 1794071230,
       "url": "https://github.com/nilovelez/glotpress-stats",
       "status_url": "https://raw.githubusercontent.com/nilovelez/glotpress-stats/master/guppy/STATUS.md",
-      "icon": null
+      "icon": null,
+      "type": "wordpress-plugin"
     },
     {
       "id": "nilovelez-intentionally-blank",
@@ -108,7 +111,8 @@
       "last_update_unix": 1797942665,
       "url": "https://github.com/nilovelez/machete",
       "status_url": "https://raw.githubusercontent.com/nilovelez/machete/master/guppy/STATUS.md",
-      "icon": "https://ps.w.org/machete/assets/icon-128x128.png"
+      "icon": "https://ps.w.org/machete/assets/icon-128x128.png?t=1798202503",
+      "type": "wordpress-plugin"
     },
     {
       "id": "nilovelez-machete-share-block",
@@ -168,7 +172,8 @@
       "last_update_unix": 1798195140,
       "url": "https://github.com/nilovelez/quevedo",
       "status_url": "https://raw.githubusercontent.com/nilovelez/quevedo/master/guppy/STATUS.md",
-      "icon": "https://ps.w.org/quevedo/assets/icon-128x128.png"
+      "icon": "https://ps.w.org/quevedo/assets/icon-128x128.png?t=1798202507",
+      "type": "wordpress-plugin"
     },
     {
       "id": "nilovelez-slack-recorder",
