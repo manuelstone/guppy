@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25 13:37:59 +0000",
-  "generated_unix": 1798205879,
+  "generated": "2026-12-25 13:39:49 +0000",
+  "generated_unix": 1798205989,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -13,7 +13,8 @@
       "url": "https://github.com/nilovelez/classic-honeypot-for-cf7",
       "status_url": "https://raw.githubusercontent.com/nilovelez/classic-honeypot-for-cf7/main/guppy/STATUS.md",
       "icon": "https://ps.w.org/classic-honeypot-for-cf7/assets/icon-128x128.png?t=1798202496",
-      "type": "wordpress-plugin"
+      "type": "wordpress-plugin",
+      "wporg_slug": "classic-honeypot-for-cf7"
     },
     {
       "id": "nilovelez-cute-wp-badges",
