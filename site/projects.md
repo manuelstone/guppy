@@ -1,14 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 01:05:02 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 08:44:11 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
-Waiting for WordPress.org to release the version 2.0 package and load its new strings for translation. Version 2.0 is already published; next, translating it into Spanish.
+Waiting for the Spanish translation of version 2.0 on WordPress.org. Version 2.0 is already available there as a download and as an update.
 
-Updated: 2026-12-24 20:31:11 +0100
+Updated: 2026-12-25 09:42:35 +0100
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
