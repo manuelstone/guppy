@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 08:44:11 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 10:02:31 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -17,12 +17,6 @@ Waiting for the WordPress.org Plugins team to review version 1.0.0, submitted to
 Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
-
-### [Machete Social Share Block](https://github.com/nilovelez/machete-share-block)
-
-Version 0.1.1 is published on WordPress.org. Version 1.0.0 is ready, with button colors, icon-only buttons and sortable networks, but not released. Next: final tests and release.
-
-Updated: 2026-12-25 02:02:47 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
@@ -79,6 +73,12 @@ LadyQR 1.2.0 is published on GitHub. The press kit has its BrandScript and devel
 Updated: 2026-11-04 09:36:14 +0100
 
 ## Inactive
+
+### [Machete Social Share Block](https://github.com/nilovelez/machete-share-block)
+
+Version 1.0.0 is published on WordPress.org, with button colors, icon-only buttons and a sortable list of networks. Next: plan the integration with the Machete plugin.
+
+Updated: 2026-12-25 11:01:14 +0100
 
 ### [PDF Diva](https://github.com/nilovelez/pdf-diva)
 
