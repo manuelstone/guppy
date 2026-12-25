@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 18:37:46 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 18:49:08 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -12,17 +12,17 @@ Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
 
+### [wp-agentic-workflow](https://github.com/nilovelez/wp-agentic-workflow)
+
+The skill now covers WordPress themes as well as plugins, with Theme Check; theme releases on WordPress.org are not covered yet. Next: a plugin started from scratch.
+
+Updated: 2026-12-25 19:48:23 +0100
+
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
 Version 2.0 is on WordPress.org, with a live preview. Version 2.1, with a role for people who only write, is finished in development; next, publishing it.
 
 Updated: 2026-12-25 19:37:06 +0100
-
-### [wp-agentic-workflow](https://github.com/nilovelez/wp-agentic-workflow)
-
-The skill now covers WordPress themes as well as plugins, with Theme Check; theme releases on WordPress.org are not covered yet. Next: a plugin started from scratch.
-
-Updated: 2026-12-25 19:32:31 +0100
 
 ### [APS-C Crop Calculator](https://github.com/nilovelez/apsc-crop)
 
