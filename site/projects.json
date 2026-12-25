@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25 12:43:18 +0000",
-  "generated_unix": 1798202598,
+  "generated": "2026-12-25 12:44:55 +0000",
+  "generated_unix": 1798202695,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -12,7 +12,8 @@
       "last_update_unix": 1793357101,
       "url": "https://github.com/nilovelez/classic-honeypot-for-cf7",
       "status_url": "https://raw.githubusercontent.com/nilovelez/classic-honeypot-for-cf7/main/guppy/STATUS.md",
-      "icon": "https://ps.w.org/classic-honeypot-for-cf7/assets/icon-128x128.png"
+      "icon": "https://ps.w.org/classic-honeypot-for-cf7/assets/icon-128x128.png?t=1798202496",
+      "type": "wordpress-plugin"
     },
     {
       "id": "nilovelez-cute-wp-badges",
@@ -124,7 +125,8 @@
       "last_update_unix": 1798197460,
       "url": "https://github.com/nilovelez/machete-share-block",
       "status_url": "https://raw.githubusercontent.com/nilovelez/machete-share-block/main/guppy/STATUS.md",
-      "icon": "https://ps.w.org/machete-share-block/assets/icon-128x128.png"
+      "icon": "https://ps.w.org/machete-share-block/assets/icon-128x128.png?t=1798202505",
+      "type": "wordpress-plugin"
     },
     {
       "id": "nilovelez-nilovelez",
