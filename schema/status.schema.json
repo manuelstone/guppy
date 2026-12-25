@@ -69,6 +69,11 @@
       "description": "Public URL of the project's icon, ideally a square 128x128 PNG, or null.",
       "type": ["string", "null"],
       "pattern": "^https://"
+    },
+    "type": {
+      "description": "Optional. What kind of project it is, for clients with views specific to that kind. Omitted when no value applies.",
+      "type": "string",
+      "enum": ["wordpress-plugin"]
     }
   }
 }

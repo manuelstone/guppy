@@ -37,7 +37,7 @@ Guppy and its site are public. **`STATUS.json` is public data**: it must never c
 
 ## Project status: `STATUS.json`
 
-Lives at `guppy/STATUS.json` in each project repo, and as `projects/<id>.json` in Guppy. All fields are required. Fields with no value are `null`, never omitted. No other fields are allowed.
+Lives at `guppy/STATUS.json` in each project repo, and as `projects/<id>.json` in Guppy. All fields are required except `type`. Required fields with no value are `null`, never omitted. No other fields are allowed.
 
 ```json
 {
@@ -66,6 +66,7 @@ Lives at `guppy/STATUS.json` in each project repo, and as `projects/<id>.json` i
 | `url` | string | Main link for the project: its repo, or its website if it has no repo. |
 | `status_url` | string or `null` | Raw URL of the project's `guppy/STATUS.md`, or `null` if it has none. |
 | `icon` | string or `null` | Public URL of the project's icon, or `null`. See [Icon](#icon). |
+| `type` | string, optional | What kind of project it is. See [Type](#type). |
 
 ### Identifier
 
@@ -77,9 +78,19 @@ The identifier is also the file name in Guppy (`projects/<id>.json`). For projec
 
 `icon` is any public `https` URL, or `null` when the project has no icon (clients then draw a placeholder). The recommended format is a **square 128×128 PNG**, the size WordPress uses for plugin icons. Icons are precomposed: they carry whatever background, effects and corners they need, and clients show them as they are, on a transparent background. Where to host it:
 
-- **An existing public copy**, such as the WordPress.org plugin CDN: `https://ps.w.org/<plugin-slug>/assets/icon-128x128.png`.
+- **An existing public copy**, such as the WordPress.org plugin CDN: `https://ps.w.org/<plugin-slug>/assets/icon-128x128.png?t=<unix time>`. The CDN caches each URL for a very long time, so the `t` parameter is mandatory there: it is the Unix timestamp of the moment the URL is written. Every time the image changes on WordPress.org, write a new timestamp, so the URL changes and the new image is served.
 - **The project repo**, through its raw URL, if the repo is public.
 - **Guppy**, for private repos or projects without a public copy: add the file as `site/icons/projects/<id>.png` in Guppy and use `https://guppy.manolito.com.es/icons/projects/<id>.png`.
+
+### Type
+
+`type` lets clients offer views for one kind of project. It is optional: leave it out when no value applies, and never set it to `null`.
+
+| Value | Meaning |
+|---|---|
+| `wordpress-plugin` | A WordPress plugin, whether or not it is published on WordPress.org. Themes and tools for WordPress development are not plugins. |
+
+The list is closed. Adding a value is a contract change.
 
 ### Status values
 
@@ -97,7 +108,7 @@ Only Nilo archives a project. An agent never sets `archived`, nor suggests it, o
 
 ### Updating `last_update`
 
-`last_update` and `last_update_unix` record when the status was last **reported**: the end of the last work session on the project, the one that added the newest entry to the Log in `guppy/STATUS.md`. Every work session updates them, even when `status` stays the same (an `active` project that keeps moving is updated after each session), so a stale date means nobody has worked on the project since. They are not the time the file was committed or synced, and changing only `title`, `description` or `icon` does not touch them.
+`last_update` and `last_update_unix` record when the status was last **reported**: the end of the last work session on the project, the one that added the newest entry to the Log in `guppy/STATUS.md`. Every work session updates them, even when `status` stays the same (an `active` project that keeps moving is updated after each session), so a stale date means nobody has worked on the project since. They are not the time the file was committed or synced, and changing only `title`, `description`, `icon` or `type` does not touch them.
 
 Both fields must describe the same instant. Take the timestamp once and format it, instead of reading the clock twice:
 

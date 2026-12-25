@@ -102,7 +102,7 @@ Commit and push with a clear message (`Remove GlotPress Stats from the backlog`)
 
 ## The `registrar-en-guppy` skill
 
-It lives in `skills/registrar-en-guppy/`, is installed on each machine with `npx skills add manuelstone/guppy -g -a claude-code` and updated with `npx skills update -g`. It downloads the onboarding message from this repo and applies it in the project, and it also changes a registered project's data in Guppy (icon, title, description, status) by editing the project's `guppy/STATUS.json`. It never writes to Guppy. It has no rules of its own, so any workflow change is made in the onboarding message or the contract.
+It lives in `skills/registrar-en-guppy/`, is installed on each machine with `npx skills add manuelstone/guppy -g -a claude-code` and updated with `npx skills update -g`. It downloads the onboarding message from this repo and applies it in the project, and it also changes a registered project's data in Guppy (icon, title, description, type, status) by editing the project's `guppy/STATUS.json`. It never writes to Guppy. It has no rules of its own, so any workflow change is made in the onboarding message or the contract.
 
 If Nilo asks a Guppy session to change a project's icon, title or description, the change belongs in that project: point him to the skill in the project's session ("cambia el icono del proyecto en Guppy a <url>"). If you change the skill, commit it here and remind Nilo to update it on his machines.
 
