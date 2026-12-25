@@ -4,8 +4,8 @@
   "description": "WordPress block that lets visitors share your content on Facebook, X, LinkedIn, WhatsApp and Pinterest.",
   "status": "inactive",
   "status_text": "Version 1.0.0 is published on WordPress.org, with button colors, icon-only buttons and a sortable list of networks. Next: plan the integration with the Machete plugin.",
-  "last_update": "2026-12-25 11:01:14 +0100",
-  "last_update_unix": 1798192874,
+  "last_update": "2026-12-25 12:17:40 +0100",
+  "last_update_unix": 1798197460,
   "url": "https://github.com/nilovelez/machete-share-block",
   "status_url": "https://raw.githubusercontent.com/nilovelez/machete-share-block/main/guppy/STATUS.md",
   "icon": "https://ps.w.org/machete-share-block/assets/icon-128x128.png"
