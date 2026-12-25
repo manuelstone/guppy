@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 00:30:49 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 00:57:23 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -22,7 +22,7 @@ Updated: 2026-12-23 14:33:26 +0100
 
 Version 0.1.1 is published on WordPress.org. Version 1.0.0 is ready, with button colors, icon-only buttons and sortable networks, but not released. Next: final tests and release.
 
-Updated: 2026-12-25 01:22:26 +0100
+Updated: 2026-12-25 01:45:01 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
