@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 18:34:51 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 18:37:46 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -11,6 +11,12 @@ Waiting for the WordPress.org Plugins team to review version 1.0.0, submitted to
 Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
+
+### [Quevedo](https://github.com/nilovelez/quevedo)
+
+Version 2.0 is on WordPress.org, with a live preview. Version 2.1, with a role for people who only write, is finished in development; next, publishing it.
+
+Updated: 2026-12-25 19:37:06 +0100
 
 ### [wp-agentic-workflow](https://github.com/nilovelez/wp-agentic-workflow)
 
@@ -23,12 +29,6 @@ Updated: 2026-12-25 19:32:31 +0100
 Version 1.3.1 is published on WordPress.org. Next: define the next version, starting with how the aperture field moves between values.
 
 Updated: 2026-12-25 17:31:59 +0100
-
-### [Quevedo](https://github.com/nilovelez/quevedo)
-
-Version 2.0 is published on WordPress.org and translated into Spanish. Next, a live preview in the plugin directory with WordPress Playground.
-
-Updated: 2026-12-25 11:39:00 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
