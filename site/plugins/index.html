@@ -30,7 +30,7 @@
       <div class="body">
         <div class="plugins" id="items"></div>
         <p class="note" id="problem" role="status" hidden></p>
-        <p class="note"><b class="is-red">Red</b>: not updated for a year or more, not tested with any of the last three WordPress versions, or requiring a PHP version that is no longer supported. <b class="is-orange">Orange</b>: requiring a PHP version that WordPress.org does not consider secure or acceptable.</p>
+        <p class="note"><b class="is-red">Red</b>: not updated for a year or more, not tested with any of the last three WordPress versions, or requiring a PHP version that WordPress.org does not consider secure or acceptable. <b class="is-orange">Orange</b>: requiring a PHP version that is no longer supported but still acceptable.</p>
       </div>
     </section>
   </main>
@@ -104,8 +104,8 @@
       function phpColor(version) {
         const r = php[version];
         if (!r) return '';
-        if (!r.is_supported) return 'is-red';
-        return r.is_secure && r.is_acceptable ? '' : 'is-orange';
+        if (!r.is_secure || !r.is_acceptable) return 'is-red';
+        return r.is_supported ? '' : 'is-orange';
       }
 
       const STAR = 'M8 1l2.1 4.5 4.9.6-3.6 3.4.9 4.9L8 12l-4.3 2.4.9-4.9L1 6.1l4.9-.6z';
