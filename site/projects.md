@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 15:21:01 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 16:19:06 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -71,14 +71,6 @@ Updated: 2026-11-04 15:57:24 +0100
 LadyQR 1.2.0 is published on GitHub. The press kit has its BrandScript and development moved to a Mac with a regenerable test environment. Next: the backlog, such as the encoder as a library.
 
 Updated: 2026-11-04 09:36:14 +0100
-
-## Planned
-
-### [Screen Castor](https://github.com/nilovelez/screen-castor)
-
-The repository has been created and development has not started. Next step: define the scope of the project.
-
-Updated: 2026-12-25 16:11:23 +0100
 
 ## Inactive
 
