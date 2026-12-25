@@ -14,12 +14,18 @@
   <!-- Dashboard, the home page. Static: it reads projects.json in the browser, so it never needs regenerating. -->
   <main class="page">
     <section class="launcher" aria-label="Projects">
-      <div class="search">
-        <a class="home-link" href="about/" title="About Guppy: pages, files and API" aria-label="About Guppy">
-          <img src="icons/icon-192.png" alt="" width="30" height="30">
+      <header class="top">
+        <a class="brand" href="about/" title="About Guppy: pages, files and API" aria-label="About Guppy">
+          <img src="icons/icon-192.png" alt="" width="30" height="30"><b>Guppy</b>
         </a>
-        <input id="q" type="search" placeholder="Search your projects" autocomplete="off" aria-label="Search projects">
+        <nav class="tabs" aria-label="Sections">
+          <a href="./" aria-current="page">Projects <span id="n-projects"></span></a>
+          <a href="plugins/">Plugins <span id="n-plugins"></span></a>
+        </nav>
         <span class="stamp" id="stamp">Loading…</span>
+      </header>
+      <div class="search">
+        <input id="q" type="search" placeholder="Search your projects" autocomplete="off" aria-label="Search projects">
         <button class="view-toggle" id="view" type="button"></button>
       </div>
       <div class="body">
@@ -29,16 +35,12 @@
     </section>
   </main>
 
+  <script src="guppy.js"></script>
   <script>
     (() => {
-      const DATA_URL = 'projects.json';
-      const REFETCH_MS = 5 * 60 * 1000;   // pick up new statuses without a reload
-      const REDRAW_MS = 60 * 1000;        // keep the "ago" times fresh
+      const { $, ago, el, icon, matches, isCurrent, start } = window.guppy;
       const ORDER = ['blocked', 'active', 'planned', 'inactive', 'archived'];
-      // Current: every project still in play, paused ones included. Only archived ones are left out.
-      const CURRENT = ['blocked', 'active', 'planned', 'inactive'];
       const LABEL = { blocked: 'Blocked', active: 'Active', planned: 'Planned', inactive: 'Inactive', archived: 'Archived' };
-      const $ = (id) => document.getElementById(id);
 
       let projects = [];
       let generatedUnix = 0;
@@ -53,52 +55,10 @@
       const ICONS_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>';
       const DETAILS_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4.5" width="4.5" height="4.5" rx="1"/><rect x="4" y="15" width="4.5" height="4.5" rx="1"/><path d="M11.5 5.5h8.5M11.5 8h6M11.5 16h8.5M11.5 18.5h6"/></svg>';
 
-      const rtf = new Intl.RelativeTimeFormat('en', { numeric: 'auto' });
-      const UNITS = [['year', 31557600], ['month', 2629800], ['week', 604800], ['day', 86400], ['hour', 3600], ['minute', 60], ['second', 1]];
-      function ago(unix) {
-        const s = unix - Date.now() / 1000;
-        const [unit, size] = UNITS.find(([, size]) => Math.abs(s) >= size) || UNITS[UNITS.length - 1];
-        return rtf.format(Math.round(s / size), unit);
-      }
-
-      function el(tag, cls, text) {
-        const e = document.createElement(tag);
-        if (cls) e.className = cls;
-        if (text != null) e.textContent = text;
-        return e;
-      }
-
-      // Projects without an icon get their initials on a color derived from their id, so it never changes.
-      function hue(id) { let h = 0; for (const c of id) h = (h * 31 + c.charCodeAt(0)) % 360; return h; }
-      function initials(title) {
-        const words = title.replace(/[^\p{L}\p{N} -]/gu, ' ').split(/[\s-]+/).filter(Boolean);
-        if (!words.length) return '?';
-        return (words.length > 1 ? words[0][0] + words[1][0] : words[0].slice(0, 2)).toUpperCase();
-      }
-      function icon(p) {
-        const span = el('span', 'icon');
-        span.style.setProperty('--h', hue(p.id));
-        if (p.icon) {
-          // A real icon is assumed to be precomposed (background, effects, corners): shown as is.
-          span.classList.add('has-image');
-          const img = el('img');
-          img.src = p.icon;
-          img.alt = '';
-          span.append(img);
-        } else {
-          span.textContent = initials(p.title);
-        }
-        return span;
-      }
-
       function link(cls, p) {
         const a = el('a', cls);
         a.href = p.url;
         return a;
-      }
-
-      function matches(p, q) {
-        return !q || [p.title, p.description, p.status_text, p.id].join(' ').toLowerCase().includes(q);
       }
 
       function render() {
@@ -113,7 +73,7 @@
 
         // Filters with counts: Current (the default: everything but archived), then each status in contract
         // order. Empty statuses are hidden unless selected.
-        const counts = { current: visible.filter((p) => CURRENT.includes(p.status)).length };
+        const counts = { current: visible.filter(isCurrent).length };
         for (const s of ORDER) counts[s] = visible.filter((p) => p.status === s).length;
         const filters = $('filters');
         filters.replaceChildren();
@@ -135,7 +95,7 @@
         // Projects: most recently updated first, whatever their status.
         // A search looks through every status, so archived projects can still be found.
         // Both views show the description as a tooltip on hover.
-        const inFilter = (p) => q || (filter === 'current' ? CURRENT.includes(p.status) : p.status === filter);
+        const inFilter = (p) => q || (filter === 'current' ? isCurrent(p) : p.status === filter);
         const items = $('items');
         items.className = view === 'details' ? 'rows' : 'tiles';
         items.replaceChildren();
@@ -170,45 +130,19 @@
         if (generatedUnix) $('stamp').textContent = `Updated ${ago(generatedUnix)}`;
       }
 
-      async function load() {
-        try {
-          // no-cache revalidates with the server: an unchanged file costs a 304.
-          const res = await fetch(DATA_URL, { cache: 'no-cache' });
-          if (!res.ok) throw new Error(`HTTP ${res.status}`);
-          const data = await res.json();
-          projects = data.projects;
-          generatedUnix = data.generated_unix;
-          render();
-        } catch (err) {
-          $('stamp').textContent = projects.length ? 'Offline: showing the last data' : 'Could not load the projects. Retrying in 5 minutes.';
-        }
-      }
-
       $('view').addEventListener('click', () => {
         view = view === 'details' ? 'icons' : 'details';
         try { localStorage.setItem('guppy-view', view); } catch (e) {}
         render();
       });
-      $('q').addEventListener('input', render);
-      $('q').addEventListener('keydown', (e) => {
-        if (e.key === 'Enter') {
-          const first = document.querySelector('#items a');
-          if (first) location.href = first.href;
-        }
-        if (e.key === 'Escape') {
-          e.target.value = '';
-          render();
-        }
+      start({
+        dataUrl: 'projects.json',
+        onData(data) {
+          projects = data.projects;
+          generatedUnix = data.generated_unix;
+        },
+        render,
       });
-      // Typing anywhere starts a search.
-      document.addEventListener('keydown', (e) => {
-        if (e.target.matches('input, textarea') || e.metaKey || e.ctrlKey || e.altKey || e.key.length !== 1) return;
-        $('q').focus();
-      });
-
-      load();
-      setInterval(load, REFETCH_MS);
-      setInterval(render, REDRAW_MS);
     })();
   </script>
 </body>

@@ -1,6 +1,7 @@
-/* Shared styles for Guppy's public pages: the dashboard (index.html, the home page) and the about page (about/index.html).
-   Layout: the dashboard is a launcher panel. Projects are filtered by status and shown in one of two views,
-   switched from the corner: details (rows with the full status text, the default) or icons (tiles). */
+/* Shared styles for Guppy's public pages: the dashboard (index.html, the home page), the plugins page
+   (plugins/index.html) and the about page (about/index.html).
+   Layout: the first two are a panel with tabs. The dashboard filters projects by status and shows them in one of
+   two views, switched from the corner: details (rows with the full status text, the default) or icons (tiles). */
 
 :root {
   --bg: #eef2f3;
@@ -15,6 +16,8 @@
   --planned: #3b7dd8;
   --inactive: #8a979b;
   --archived: #a7b2b5;
+  --red: #c62f1c;
+  --orange: #a85800;
   --shadow: rgb(20 37 43 / 0.35);
   --font-ui: "Libre Franklin", "Helvetica Neue", helvetica, arial, sans-serif;
   --font-data: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -35,6 +38,8 @@
     --planned: #6aa4f0;
     --inactive: #7d8d92;
     --archived: #5f6f74;
+    --red: #ff8f76;
+    --orange: #f5b04c;
     --shadow: rgb(0 0 0 / 0.6);
     color-scheme: dark;
   }
@@ -64,6 +69,8 @@ a { color: inherit; }
 .s-inactive { --c: var(--inactive); }
 .s-archived { --c: var(--archived); }
 .empty { color: var(--muted); padding: 24px 4px; margin: 0; }
+.is-red { --c: var(--red); color: var(--c); }
+.is-orange { --c: var(--orange); color: var(--c); }
 
 /* ---------- Home ---------- */
 .home { display: grid; gap: 28px; padding-block: 24px; }
@@ -85,13 +92,20 @@ a { color: inherit; }
 
 /* ---------- Dashboard ---------- */
 .launcher { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 18px 50px -24px var(--shadow); }
+.top { display: flex; align-items: stretch; gap: 22px; padding: 0 22px; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; text-decoration: none; }
+.brand img { width: 30px; height: 30px; border-radius: 8px; display: block; }
+.tabs { display: flex; gap: 4px; flex: 1; }
+.tabs a { display: flex; align-items: center; gap: 7px; padding: 17px 12px 14px; margin-bottom: -1px; border-bottom: 3px solid transparent; font-weight: 600; color: var(--muted); text-decoration: none; }
+.tabs a:hover, .tabs a[aria-current] { color: var(--fg); }
+.tabs a[aria-current] { border-bottom-color: var(--accent); }
+.tabs span { font: 400 12px var(--font-data); }
+.top .stamp { align-self: center; }
 .search { display: flex; align-items: center; gap: 12px; padding: 16px 22px; border-bottom: 1px solid var(--line); }
 .search > svg { width: 20px; height: 20px; color: var(--muted); flex: none; }
 .search input { flex: 1; min-width: 0; font: 400 20px var(--font-ui); color: var(--fg); background: none; border: 0; outline: none; }
 .search input::placeholder { color: var(--muted); opacity: 0.8; }
 .stamp { font: 400 12px var(--font-data); color: var(--muted); white-space: nowrap; }
-.home-link { display: inline-grid; place-items: center; width: 30px; height: 30px; flex: none; border-radius: 8px; }
-.home-link img { width: 30px; height: 30px; border-radius: 8px; display: block; }
 .view-toggle { display: inline-grid; place-items: center; width: 34px; height: 34px; flex: none; padding: 0; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 9px; cursor: pointer; }
 .view-toggle:hover { color: var(--fg); background: var(--panel-2); }
 .view-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
@@ -121,7 +135,35 @@ a { color: inherit; }
 .tip { position: absolute; z-index: 2; left: 50%; top: calc(100% - 6px); transform: translateX(-50%); width: min(260px, 80vw); padding: 10px 12px; background: var(--fg); color: var(--bg); font-size: 13px; text-align: left; border-radius: 10px; opacity: 0; pointer-events: none; transition: opacity 0.12s; }
 .tile:hover .tip, .tile:focus-visible .tip { opacity: 1; }
 
+/* ---------- Plugins ---------- */
+.plugins { display: grid; }
+.plugin { display: grid; grid-template-columns: 48px minmax(0, 1fr) 190px 130px 120px; column-gap: 14px; padding: 12px 0; }
+.plugin + .plugin { border-top: 1px solid var(--line); }
+.plugin .icon { width: 48px; height: 48px; border-radius: 12px; font-size: 17px; }
+.plugin h2 { margin: 0; font-size: 15px; font-weight: 600; }
+.plugin h2 a { text-decoration: none; }
+.plugin h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.plugin h2 span { margin-left: 6px; font: 400 13px var(--font-data); color: var(--muted); white-space: nowrap; }
+.sub { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; margin-top: 2px; font: 400 13px var(--font-data); color: var(--muted); }
+.stars { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
+.stars > svg { width: 84px; height: 16px; display: block; }
+.plugin dl { display: contents; margin: 0; }
+.plugin dl div { display: grid; align-content: start; gap: 3px; }
+.plugin dt { font-size: 13px; color: var(--muted); }
+.plugin dd { margin: 0; font: 600 13.5px var(--font-data); }
+.plugin dd small { display: block; font-size: 12.5px; font-weight: 400; color: var(--c, var(--muted)); }
+.plugin.is-off dd { font-weight: 400; color: var(--muted); }
+.note { max-width: 80ch; margin: 16px 0 0; color: var(--muted); font-size: 13px; }
+
+@media (max-width: 860px) {
+  .plugin { grid-template-columns: 48px minmax(0, 1fr); row-gap: 8px; }
+  .plugin dl { display: grid; grid-column: 2; gap: 4px; }
+  .plugin dl div { grid-template-columns: 104px minmax(0, 1fr); align-items: baseline; }
+  .plugin dd small { display: inline-block; white-space: nowrap; }
+}
 @media (max-width: 760px) {
+  .top { padding: 0 12px; gap: 10px; }
+  .brand b { display: none; }
   .body { padding: 14px 12px 20px; }
   .search input { font-size: 17px; }
   .stamp { display: none; }

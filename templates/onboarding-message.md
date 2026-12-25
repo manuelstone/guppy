@@ -39,7 +39,7 @@ Statuses: `active` (being worked on), `blocked` (waiting for something outside t
 
 `status_text`: one or two sentences, under 200 characters, plain text. Say where the project stands and what comes next; if blocked, start with what it is waiting for and from whom. Self-contained: no relative dates, name versions and third parties. Rewrite it in full each time; the history goes in the Log.
 
-When Nilo asks to change this project's data in Guppy (its icon, title, description, type or status), edit `guppy/STATUS.json` following the contract, commit and push to the default branch: the sync publishes it. A change of only the icon, title, description or type does not touch the dates. `icon` is any public URL, ideally a square 128×128 PNG. If it is on the WordPress.org CDN (`ps.w.org`), it ends in `?t=<unix time>`: write a new timestamp every time the image changes there, because the CDN caches each URL for a very long time. Never edit the Guppy repo for this.
+When Nilo asks to change this project's data in Guppy (its icon, title, description, type, WordPress.org slug or status), edit `guppy/STATUS.json` following the contract, commit and push to the default branch: the sync publishes it. A change of only the icon, title, description, type or `wporg_slug` does not touch the dates. `icon` is any public URL, ideally a square 128×128 PNG. If it is on the WordPress.org CDN (`ps.w.org`), it ends in `?t=<unix time>`: write a new timestamp every time the image changes there, because the CDN caches each URL for a very long time. When a WordPress plugin or theme is first published on WordPress.org, add its slug in that directory as `wporg_slug`; until then, leave it out. Never edit the Guppy repo for this.
 
 Do not use CHANGELOG.md for this: it is for users. Do not edit `guppy-sync.yml`. If the Guppy sync action fails, read its log in the Actions tab and tell Nilo.
 ```
@@ -51,10 +51,11 @@ Do not use CHANGELOG.md for this: it is for users. Do not edit `guppy-sync.yml`.
 
 **5. `guppy/STATUS.json`.** Create it following the contract. The skeleton is at https://raw.githubusercontent.com/manuelstone/guppy/main/templates/STATUS.json.
 
-- If Guppy already has a file for this project (step 2), start from it and keep `title`, `description`, `icon` and `type` unless I say otherwise (but add the `?t=<unix time>` described below to a `ps.w.org` icon that lacks it, and `type` to a WordPress plugin that lacks it). If `guppy/STATUS.md` describes a newer situation than its `status` and `status_text`, update them and take new dates as described in the section above; otherwise keep the dates.
+- If Guppy already has a file for this project (step 2), start from it and keep `title`, `description`, `icon`, `type` and `wporg_slug` unless I say otherwise (but add the `?t=<unix time>` described below to a `ps.w.org` icon that lacks it, and `type` and `wporg_slug` to a WordPress plugin or theme that should have them). If `guppy/STATUS.md` describes a newer situation than its `status` and `status_text`, update them and take new dates as described in the section above; otherwise keep the dates.
 - If it is a new project, write `title` and `description` from the README (ask me if they are not clear), `status` and `status_text` from the real status, and the dates from a single timestamp taken now.
 - `url` is `https://github.com/<owner>/<repo>`, `status_url` is `https://raw.githubusercontent.com/<owner>/<repo>/<default-branch>/guppy/STATUS.md`. `icon` is a public URL of the project's icon, ideally a square 128×128 PNG (for a WordPress plugin published on WordPress.org, `https://ps.w.org/<plugin-slug>/assets/icon-128x128.png?t=<unix time>`, with the current Unix timestamp, because that CDN caches each URL for a very long time); if there is none, ask me, and use `null` if I have none either.
-- If the project is a WordPress plugin, add `"type": "wordpress-plugin"`. Otherwise leave `type` out.
+- If the project is a WordPress plugin or theme, add `"type": "wordpress-plugin"` or `"type": "wordpress-theme"`. Otherwise leave `type` out.
+- If that plugin or theme is already published on WordPress.org, add its slug there as `wporg_slug`: the last part of `https://wordpress.org/plugins/<slug>/` or `https://wordpress.org/themes/<slug>/`, which may differ from the repo name. Open that page and check that it is this project. If it is not published yet, or is waiting for review, leave `wporg_slug` out.
 
 Validate it. This needs Node.js 18 or later:
 

@@ -37,7 +37,7 @@ Guppy and its site are public. **`STATUS.json` is public data**: it must never c
 
 ## Project status: `STATUS.json`
 
-Lives at `guppy/STATUS.json` in each project repo, and as `projects/<id>.json` in Guppy. All fields are required except `type`. Required fields with no value are `null`, never omitted. No other fields are allowed.
+Lives at `guppy/STATUS.json` in each project repo, and as `projects/<id>.json` in Guppy. All fields are required except `type` and `wporg_slug`. Required fields with no value are `null`, never omitted. No other fields are allowed.
 
 ```json
 {
@@ -67,6 +67,7 @@ Lives at `guppy/STATUS.json` in each project repo, and as `projects/<id>.json` i
 | `status_url` | string or `null` | Raw URL of the project's `guppy/STATUS.md`, or `null` if it has none. |
 | `icon` | string or `null` | Public URL of the project's icon, or `null`. See [Icon](#icon). |
 | `type` | string, optional | What kind of project it is. See [Type](#type). |
+| `wporg_slug` | string, optional | Slug of a plugin or theme in the WordPress.org directory. See [WordPress.org slug](#wordpressorg-slug). |
 
 ### Identifier
 
@@ -88,9 +89,16 @@ The identifier is also the file name in Guppy (`projects/<id>.json`). For projec
 
 | Value | Meaning |
 |---|---|
-| `wordpress-plugin` | A WordPress plugin, whether or not it is published on WordPress.org. Themes and tools for WordPress development are not plugins. |
+| `wordpress-plugin` | A WordPress plugin, whether or not it is published on WordPress.org. |
+| `wordpress-theme` | A WordPress theme, whether or not it is published on WordPress.org. |
 
-The list is closed. Adding a value is a contract change.
+Tools for WordPress development are neither. The list is closed. Adding a value is a contract change.
+
+### WordPress.org slug
+
+`wporg_slug` is the project's slug in the WordPress.org directory: the last part of `https://wordpress.org/plugins/<slug>/` or `https://wordpress.org/themes/<slug>/`. It often differs from the repo name, so take it from that page, never from the repo. It is only valid when `type` is `wordpress-plugin` or `wordpress-theme`, which says which of the two directories it belongs to.
+
+Add it when the project is published there, not before: **without `wporg_slug`, clients take the project as not published**. While a submission is waiting for review, leave it out, because the slug could belong to somebody else's project.
 
 ### Status values
 
@@ -108,7 +116,7 @@ Only Nilo archives a project. An agent never sets `archived`, nor suggests it, o
 
 ### Updating `last_update`
 
-`last_update` and `last_update_unix` record when the status was last **reported**: the end of the last work session on the project, the one that added the newest entry to the Log in `guppy/STATUS.md`. Every work session updates them, even when `status` stays the same (an `active` project that keeps moving is updated after each session), so a stale date means nobody has worked on the project since. They are not the time the file was committed or synced, and changing only `title`, `description`, `icon` or `type` does not touch them.
+`last_update` and `last_update_unix` record when the status was last **reported**: the end of the last work session on the project, the one that added the newest entry to the Log in `guppy/STATUS.md`. Every work session updates them, even when `status` stays the same (an `active` project that keeps moving is updated after each session), so a stale date means nobody has worked on the project since. They are not the time the file was committed or synced, and changing only `title`, `description`, `icon`, `type` or `wporg_slug` does not touch them.
 
 Both fields must describe the same instant. Take the timestamp once and format it, instead of reading the clock twice:
 
@@ -159,9 +167,11 @@ Everything public lives in `site/` in the Guppy repo and is deployed to GitHub P
 | File | Maintained | Content |
 |---|---|---|
 | `site/index.html` | By hand | Dashboard, the home page: a static page that reads `projects.json` in the browser, so it never needs regenerating. By default it shows every project except archived ones. |
+| `site/plugins/index.html` | By hand | Plugins: the projects whose `type` is `wordpress-plugin`, except archived ones. For those with a `wporg_slug`, the browser asks the WordPress.org API for their version, rating, active installs, last update, tested version and required PHP. |
 | `site/about/index.html` | By hand | About page: links to the published pages and files. |
 | `site/projects/index.html` | By hand | Redirect to the dashboard, which used to live at `/projects/`. |
-| `site/guppy.css` | By hand | Styles shared by both pages. |
+| `site/guppy.css` | By hand | Styles shared by every page. |
+| `site/guppy.js` | By hand | Code shared by the dashboard and the plugins page. |
 | `site/index.json` | By hand | API entry point: lists the pages and the available endpoints. |
 | `site/projects.json` | Generated | All project statuses. Nobody edits it by hand. |
 | `site/projects.md` | Generated | The same data for humans and agents. Nobody edits it by hand. |
@@ -176,6 +186,7 @@ Everything public lives in `site/` in the Guppy repo and is deployed to GitHub P
   "description": "Nilo Vélez's personal project manager.",
   "pages": {
     "dashboard": "https://guppy.manolito.com.es/",
+    "plugins": "https://guppy.manolito.com.es/plugins/",
     "about": "https://guppy.manolito.com.es/about/"
   },
   "endpoints": {
@@ -212,6 +223,7 @@ The same data in a Markdown document for humans and agents. Projects are grouped
 ## Endpoints
 
 - `https://guppy.manolito.com.es/` — dashboard
+- `https://guppy.manolito.com.es/plugins/` — WordPress plugins
 - `https://guppy.manolito.com.es/about/` — links to the published pages and files
 - `https://guppy.manolito.com.es/index.json` — API entry point
 - `https://guppy.manolito.com.es/projects.json`

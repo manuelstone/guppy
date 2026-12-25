@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Guppy Plugins</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../icons/favicon-16.png">
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="../guppy.css">
+</head>
+<body>
+  <!-- WordPress plugins. Static: the browser reads ../projects.json and asks the WordPress.org API for the rest. -->
+  <main class="page">
+    <section class="launcher" aria-label="Plugins">
+      <header class="top">
+        <a class="brand" href="../about/" title="About Guppy: pages, files and API" aria-label="About Guppy">
+          <img src="../icons/icon-192.png" alt="" width="30" height="30"><b>Guppy</b>
+        </a>
+        <nav class="tabs" aria-label="Sections">
+          <a href="../">Projects <span id="n-projects"></span></a>
+          <a href="./" aria-current="page">Plugins <span id="n-plugins"></span></a>
+        </nav>
+        <span class="stamp" id="stamp">Loading…</span>
+      </header>
+      <div class="search">
+        <input id="q" type="search" placeholder="Search your plugins" autocomplete="off" aria-label="Search plugins">
+      </div>
+      <div class="body">
+        <div class="plugins" id="items"></div>
+        <p class="note" id="problem" role="status" hidden></p>
+        <p class="note"><b class="is-red">Red</b>: not updated for a year or more, not tested with any of the last three WordPress versions, or requiring a PHP version that is no longer supported. <b class="is-orange">Orange</b>: requiring a PHP version that WordPress.org does not consider secure or acceptable.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="../guppy.js"></script>
+  <script>
+    (() => {
+      const { $, ago, el, icon, matches, isCurrent, isPlugin, start } = window.guppy;
+      const API = 'https://api.wordpress.org/';
+      const API_MS = 60 * 60 * 1000;   // the directory data changes slowly: ask once an hour
+      const YEAR_S = 31557600;
+
+      let plugins = [];
+      let info = {};          // plugin_information by slug
+      let php = {};           // serve-happy answers by PHP version
+      let wordpress = null;   // latest WordPress version
+      let state = 'loading';  // loading, ready or failed
+      let askedFor = null;    // slugs of the last request
+      let askedAt = 0;
+
+      async function getJson(path) {
+        const res = await fetch(API + path);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      }
+
+      // One request for every plugin, one for the latest WordPress and one for each PHP version in use.
+      async function askWordPress() {
+        const slugs = plugins.map((p) => p.wporg_slug).filter(Boolean).sort().join(',');
+        if (slugs === askedFor && Date.now() - askedAt < API_MS) return;
+        askedFor = slugs;
+        askedAt = Date.now();
+        if (!slugs) { state = 'ready'; return render(); }
+        try {
+          const query = new URLSearchParams({ action: 'plugin_information', 'request[slugs]': slugs });
+          for (const f of ['sections', 'versions', 'screenshots', 'contributors', 'banners', 'icons', 'tags']) query.set(`request[fields][${f}]`, '0');
+          const answer = await getJson(`plugins/info/1.2/?${query}`);
+          if (slugs !== askedFor) return;
+          info = answer;
+          state = 'ready';
+        } catch (err) {
+          // Keep the last good data, if any, and try again with the next load.
+          askedAt = 0;
+          if (state !== 'ready') state = 'failed';
+          $('problem').textContent = 'Could not reach the WordPress.org API. Retrying in 5 minutes.';
+          $('problem').hidden = false;
+          return render();
+        }
+        $('problem').hidden = true;
+        render();
+
+        // These only decide the colors, so the page works without them.
+        const versions = [...new Set(Object.values(info).map((w) => w.requires_php).filter(Boolean))];
+        await Promise.allSettled([
+          getJson('core/version-check/1.7/').then((r) => { wordpress = r.offers[0].version; }),
+          ...versions.map((v) => getJson(`core/serve-happy/1.0/?php_version=${encodeURIComponent(v)}`).then((r) => { php[v] = r; })),
+        ]);
+        render();
+      }
+
+      // "2026-12-19 8:33pm GMT" -> Unix seconds
+      function parseDate(text) {
+        const m = /^(\d{4})-(\d{2})-(\d{2}) (\d{1,2}):(\d{2})(am|pm) GMT$/.exec(text || '');
+        if (!m) return null;
+        return Date.UTC(+m[1], m[2] - 1, +m[3], (m[4] % 12) + (m[6] === 'pm' ? 12 : 0), +m[5]) / 1000;
+      }
+
+      // WordPress versions go 6.8, 6.9, 7.0, 7.1: major * 10 + minor counts them in a row.
+      function branch(version) { const [major, minor = 0] = version.split('.'); return major * 10 + +minor; }
+
+      function phpColor(version) {
+        const r = php[version];
+        if (!r) return '';
+        if (!r.is_supported) return 'is-red';
+        return r.is_secure && r.is_acceptable ? '' : 'is-orange';
+      }
+
+      const STAR = 'M8 1l2.1 4.5 4.9.6-3.6 3.4.9 4.9L8 12l-4.3 2.4.9-4.9L1 6.1l4.9-.6z';
+      const starRow = (color) => [0, 17, 34, 51, 68].map((x) => `<path transform="translate(${x})" fill="var(${color})" d="${STAR}"/>`).join('');
+      function stars(w) {
+        const span = el('span', 'stars');
+        const score = (w.rating / 20).toFixed(1);
+        span.innerHTML = `<svg viewBox="0 0 84 16" role="img" aria-label="Rated ${score} out of 5">${starRow('--line')}<svg width="${Number(w.rating) * 0.84}" height="16">${starRow('--accent')}</svg></svg>`;
+        span.append(`${score} (${w.num_ratings})`);
+        return span;
+      }
+
+      function cell(label, value, cls, small) {
+        const div = el('div');
+        const dd = el('dd', cls, value);
+        if (small) dd.append(' ', el('small', null, small));
+        div.append(el('dt', null, label), dd);
+        return div;
+      }
+
+      function row(p) {
+        const w = p.wporg_slug && info[p.wporg_slug];
+        const known = w && !w.error;
+        const article = el('article', known ? 'plugin' : 'plugin is-off');
+        const main = el('div');
+        const title = el('h2');
+        const link = el('a', null, p.title);
+        link.href = p.wporg_slug ? `https://wordpress.org/plugins/${p.wporg_slug}/` : p.url;
+        title.append(link);
+        const sub = el('div', 'sub');
+        const dl = el('dl');
+        main.append(title, sub);
+        article.append(icon(p), main, dl);
+
+        if (!known) {
+          const text = !p.wporg_slug ? 'Not published' : w ? 'Not found' : state === 'loading' ? 'Loading…' : 'No data';
+          sub.textContent = text;
+          dl.append(cell('Last updated', text), cell('Tested up to', text), cell('Requires PHP', text));
+          return article;
+        }
+
+        title.append(el('span', null, w.version));
+        if (w.num_ratings) sub.append(stars(w));
+        sub.append(el('span', null, w.active_installs ? `${w.active_installs.toLocaleString('en-US')}+ active installs` : 'Less than 10 active installs'));
+
+        const updated = parseDate(w.last_updated);
+        dl.append(updated
+          ? cell('Last updated', new Date(updated * 1000).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' }), Date.now() / 1000 - updated >= YEAR_S ? 'is-red' : '', ago(updated))
+          : cell('Last updated', w.last_updated || 'Unknown'));
+        const old = w.tested && wordpress && branch(wordpress) - branch(w.tested) > 2;
+        dl.append(cell('Tested up to', w.tested ? `WordPress ${w.tested}` : 'Not specified', old ? 'is-red' : ''));
+        dl.append(cell('Requires PHP', w.requires_php ? `${w.requires_php} or higher` : 'Not specified', phpColor(w.requires_php)));
+        return article;
+      }
+
+      function render() {
+        const q = $('q').value.trim().toLowerCase();
+        // Published plugins first, then the rest; each group in alphabetical order.
+        const visible = plugins
+          .filter((p) => matches(p, q))
+          .sort((a, b) => !!b.wporg_slug - !!a.wporg_slug || a.title.localeCompare(b.title));
+        $('items').replaceChildren(...visible.map(row));
+        if (!visible.length && plugins.length) $('items').append(el('p', 'empty', 'No plugin matches.'));
+        if (state === 'ready' && askedAt) $('stamp').textContent = `Checked ${ago(askedAt / 1000)}`;
+      }
+
+      start({
+        dataUrl: '../projects.json',
+        onData(data) {
+          plugins = data.projects.filter((p) => isPlugin(p) && isCurrent(p));
+          askWordPress();
+        },
+        render,
+      });
+    })();
+  </script>
+</body>
+</html>

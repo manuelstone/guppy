@@ -63,7 +63,11 @@ export function parseLastUpdate(text) {
   return utc - offset;
 }
 
-// Checks the schema and that both dates describe the same instant. Returns a list of problems.
+// Types that can be published in a WordPress.org directory, so they can have a wporg_slug.
+const WPORG_TYPES = ['wordpress-plugin', 'wordpress-theme'];
+
+// Checks the schema, that both dates describe the same instant and that wporg_slug goes with a
+// type that can have one. Returns a list of problems.
 export function validateStatus(project) {
   if (typeOf(project) !== 'object') return ['file must contain a JSON object'];
   const errors = [];
@@ -78,6 +82,9 @@ export function validateStatus(project) {
   }
   if (errors.length === 0 && parseLastUpdate(project.last_update) !== project.last_update_unix) {
     errors.push('last_update and last_update_unix describe different instants');
+  }
+  if ('wporg_slug' in project && !WPORG_TYPES.includes(project.type)) {
+    errors.push(`wporg_slug: only allowed when type is ${WPORG_TYPES.join(' or ')}`);
   }
   return errors;
 }

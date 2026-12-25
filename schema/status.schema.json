@@ -73,7 +73,12 @@
     "type": {
       "description": "Optional. What kind of project it is, for clients with views specific to that kind. Omitted when no value applies.",
       "type": "string",
-      "enum": ["wordpress-plugin"]
+      "enum": ["wordpress-plugin", "wordpress-theme"]
+    },
+    "wporg_slug": {
+      "description": "Optional, only for WordPress plugins and themes. The project's slug in the WordPress.org directory. Omitted when it is not published there.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
     }
   }
 }

@@ -3,6 +3,7 @@
   "description": "Nilo Vélez's personal project manager.",
   "pages": {
     "dashboard": "https://guppy.manolito.com.es/",
+    "plugins": "https://guppy.manolito.com.es/plugins/",
     "about": "https://guppy.manolito.com.es/about/"
   },
   "endpoints": {
