@@ -163,10 +163,11 @@
 
       function render() {
         const q = $('q').value.trim().toLowerCase();
-        // Published plugins first, then the rest; each group in alphabetical order.
+        // Published plugins first, the most recently updated on top; then the rest, in alphabetical order.
+        const updated = (p) => parseDate(info[p.wporg_slug]?.last_updated) || 0;
         const visible = plugins
           .filter((p) => matches(p, q))
-          .sort((a, b) => !!b.wporg_slug - !!a.wporg_slug || a.title.localeCompare(b.title));
+          .sort((a, b) => !!b.wporg_slug - !!a.wporg_slug || updated(b) - updated(a) || a.title.localeCompare(b.title));
         $('items').replaceChildren(...visible.map(row));
         if (!visible.length && plugins.length) $('items').append(el('p', 'empty', 'No plugin matches.'));
         if (state === 'ready' && askedAt) $('stamp').textContent = `Checked ${ago(askedAt / 1000)}`;
