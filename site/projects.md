@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 10:27:50 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-25 10:40:21 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -14,9 +14,9 @@ Updated: 2026-12-23 14:33:26 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
-Version 2.0 is published on WordPress.org and translated into Spanish. Next, a guide and a video.
+Version 2.0 is published on WordPress.org and translated into Spanish. Next, a live preview in the plugin directory with WordPress Playground.
 
-Updated: 2026-12-25 11:27:07 +0100
+Updated: 2026-12-25 11:39:00 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
