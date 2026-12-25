@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25 14:53:18 +0000",
-  "generated_unix": 1798210398,
+  "generated": "2026-12-25 15:12:40 +0000",
+  "generated_unix": 1798211560,
   "projects": [
     {
       "id": "nilovelez-apsc-crop",
@@ -194,6 +194,18 @@
       "icon": "https://ps.w.org/quevedo/assets/icon-128x128.png?t=1798202507",
       "type": "wordpress-plugin",
       "wporg_slug": "quevedo"
+    },
+    {
+      "id": "nilovelez-screen-castor",
+      "title": "Screen Castor",
+      "description": "App for sharing your screen via screencast.",
+      "status": "planned",
+      "status_text": "The repository has been created and development has not started. Next step: define the scope of the project.",
+      "last_update": "2026-12-25 16:11:23 +0100",
+      "last_update_unix": 1798211483,
+      "url": "https://github.com/nilovelez/screen-castor",
+      "status_url": "https://raw.githubusercontent.com/nilovelez/screen-castor/main/guppy/STATUS.md",
+      "icon": null
     },
     {
       "id": "nilovelez-slack-recorder",
