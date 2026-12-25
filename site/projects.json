@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25 20:57:45 +0000",
-  "generated_unix": 1798232265,
+  "generated": "2026-12-25 20:58:10 +0000",
+  "generated_unix": 1798232290,
   "projects": [
     {
       "id": "nilovelez-apsc-crop",
@@ -127,7 +127,7 @@
       "last_update_unix": 1797942665,
       "url": "https://github.com/nilovelez/machete",
       "status_url": "https://raw.githubusercontent.com/nilovelez/machete/master/guppy/STATUS.md",
-      "icon": "https://ps.w.org/machete/assets/icon-128x128.png?t=1798202503",
+      "icon": "https://ps.w.org/machete/assets/icon-128x128.png?t=1798232234",
       "type": "wordpress-plugin",
       "wporg_slug": "machete"
     },
