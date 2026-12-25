@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25 13:29:56 +0000",
-  "generated_unix": 1798205396,
+  "generated": "2026-12-25 13:37:59 +0000",
+  "generated_unix": 1798205879,
   "projects": [
     {
       "id": "nilovelez-classic-honeypot-for-cf7",
@@ -113,7 +113,8 @@
       "url": "https://github.com/nilovelez/machete",
       "status_url": "https://raw.githubusercontent.com/nilovelez/machete/master/guppy/STATUS.md",
       "icon": "https://ps.w.org/machete/assets/icon-128x128.png?t=1798202503",
-      "type": "wordpress-plugin"
+      "type": "wordpress-plugin",
+      "wporg_slug": "machete"
     },
     {
       "id": "nilovelez-machete-share-block",
