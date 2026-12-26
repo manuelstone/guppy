@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-26 15:19:14 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-26 18:08:42 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -11,6 +11,12 @@ Waiting for the WordPress.org Plugins team to review version 1.0.0, submitted to
 Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
+
+### [Machete Social Share Block](https://github.com/nilovelez/machete-share-block)
+
+Version 1.0.0 is published on WordPress.org. Version 1.1.0 is ready but not released: its buttons look the same on every theme. Next: final review and release.
+
+Updated: 2026-12-26 18:22:59 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
@@ -79,12 +85,6 @@ Updated: 2026-11-04 09:36:14 +0100
 Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is live in the WordPress.org theme directory. No active development; the new theme description ships with the next version.
 
 Updated: 2026-12-25 13:22:00 +0100
-
-### [Machete Social Share Block](https://github.com/nilovelez/machete-share-block)
-
-Version 1.0.0 is published on WordPress.org, with button colors, icon-only buttons and a sortable list of networks. Next: plan the integration with the Machete plugin.
-
-Updated: 2026-12-25 12:17:40 +0100
 
 ### [PDF Diva](https://github.com/nilovelez/pdf-diva)
 
