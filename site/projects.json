@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27 09:05:12 +0000",
-  "generated_unix": 1798362312,
+  "generated": "2026-12-27 17:17:25 +0000",
+  "generated_unix": 1798391845,
   "projects": [
     {
       "id": "nilovelez-apsc-crop",
@@ -137,8 +137,8 @@
       "description": "WordPress block that lets visitors share your content on Facebook, X, LinkedIn, WhatsApp and Pinterest.",
       "status": "inactive",
       "status_text": "Version 1.2.0 is published on WordPress.org: by default, its buttons show only the icons on mobile. Next: Machete 5.5, whose share buttons will look the same as the ones of this block.",
-      "last_update": "2026-12-27 09:53:48 +0100",
-      "last_update_unix": 1798361628,
+      "last_update": "2026-12-27 18:16:51 +0100",
+      "last_update_unix": 1798391811,
       "url": "https://github.com/nilovelez/machete-share-block",
       "status_url": "https://raw.githubusercontent.com/nilovelez/machete-share-block/main/guppy/STATUS.md",
       "icon": "https://ps.w.org/machete-share-block/assets/icon-128x128.png?t=1798232207",
