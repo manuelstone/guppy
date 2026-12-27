@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-27 21:42:48 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-27 23:22:22 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -14,9 +14,9 @@ Updated: 2026-12-23 14:33:26 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
-Version 2.2.1 is published on WordPress.org, with a smoother loading of the editor and two bugs fixed. Next, an article and videos about Quevedo.
+Version 2.2.1 is published on WordPress.org, with a smoother loading of the editor and two bugs fixed. The plugin page has a video, in English and Spanish. Next, an article about Quevedo.
 
-Updated: 2026-12-27 22:42:05 +0100
+Updated: 2026-12-28 00:21:32 +0100
 
 ### [wp-agentic-workflow](https://github.com/nilovelez/wp-agentic-workflow)
 
