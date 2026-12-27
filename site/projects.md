@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-26 18:18:10 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-27 09:05:12 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -76,9 +76,9 @@ Updated: 2026-11-04 09:36:14 +0100
 
 ### [Machete Social Share Block](https://github.com/nilovelez/machete-share-block)
 
-Version 1.1.0 is published on WordPress.org: its buttons look the same on every theme. Next: the Machete plugin will copy their look and recommend this block.
+Version 1.2.0 is published on WordPress.org: by default, its buttons show only the icons on mobile. Next: Machete 5.5, whose share buttons will look the same as the ones of this block.
 
-Updated: 2026-12-26 19:17:37 +0100
+Updated: 2026-12-27 09:53:48 +0100
 
 ### [Intentionally Blank](https://github.com/nilovelez/intentionally-blank)
 
