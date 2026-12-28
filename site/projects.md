@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-27 23:22:22 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-28 17:24:26 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -11,6 +11,12 @@ Waiting for the WordPress.org Plugins team to review version 1.0.0, submitted to
 Updated: 2026-12-23 14:33:26 +0100
 
 ## Active
+
+### [Machete](https://github.com/nilovelez/machete)
+
+Version 5.5 is finished, tested and merged into master. Next: publish it on WordPress.org, where 5.4.1 is the current release.
+
+Updated: 2026-12-28 18:23:48 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
@@ -35,12 +41,6 @@ Updated: 2026-12-26 00:04:19 +0100
 Version 1.0.1 is on the Chrome Web Store (unlisted) and the website, now with real video, is live in English and Spanish. Next: a WordPress group tries it, then the listing goes public.
 
 Updated: 2026-12-24 19:08:30 +0100
-
-### [Machete](https://github.com/nilovelez/machete)
-
-Version 5.4.1 (tested up to WordPress 7.2, admin without jQuery) is on WordPress.org; its icons work with the new WordPress 7.2 SVG admin icons. Next: update the Live Preview blueprint.
-
-Updated: 2026-12-22 13:31:05 +0100
 
 ### [nilovelez.com](https://github.com/nilovelez/nilovelez)
 
