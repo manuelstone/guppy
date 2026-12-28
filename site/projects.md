@@ -1,16 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-28 17:24:26 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-28 22:15:49 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
-## Blocked
+## Active
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
-Waiting for the WordPress.org Plugins team to review version 1.0.0, submitted to the plugin directory on 2026-12-23. Next: publish it there once approved.
+Version 1.0.0 now has the changes asked for in the first WordPress.org plugin directory review. Next: upload the new version and wait for the Plugins team to review it.
 
-Updated: 2026-12-23 14:33:26 +0100
-
-## Active
+Updated: 2026-12-28 23:15:12 +0100
 
 ### [Machete](https://github.com/nilovelez/machete)
 
