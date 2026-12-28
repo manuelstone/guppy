@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-28 22:22:56 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-28 23:27:18 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -11,12 +11,6 @@ Waiting for the WordPress.org Plugins team to review version 1.0.0 again, upload
 Updated: 2026-12-28 23:22:21 +0100
 
 ## Active
-
-### [Machete](https://github.com/nilovelez/machete)
-
-Version 5.5 is finished, tested and merged into master. Next: publish it on WordPress.org, where 5.4.1 is the current release.
-
-Updated: 2026-12-28 18:23:48 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
@@ -73,6 +67,12 @@ LadyQR 1.2.0 is published on GitHub. The press kit has its BrandScript and devel
 Updated: 2026-11-04 09:36:14 +0100
 
 ## Inactive
+
+### [Machete](https://github.com/nilovelez/machete)
+
+Version 5.5 is published on WordPress.org. Next: decide what goes into 5.6, and retake the Spanish screenshots once the new strings are translated.
+
+Updated: 2026-12-29 00:26:07 +0100
 
 ### [Machete Social Share Block](https://github.com/nilovelez/machete-share-block)
 
