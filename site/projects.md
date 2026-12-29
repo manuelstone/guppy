@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-28 23:27:18 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-29 00:56:04 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -11,6 +11,12 @@ Waiting for the WordPress.org Plugins team to review version 1.0.0 again, upload
 Updated: 2026-12-28 23:22:21 +0100
 
 ## Active
+
+### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
+
+Version 1.0.1 is public on the Chrome Web Store, and its website is live in English and Spanish. Next: gather feedback from real use.
+
+Updated: 2026-12-29 01:55:05 +0100
 
 ### [Quevedo](https://github.com/nilovelez/quevedo)
 
@@ -29,12 +35,6 @@ Updated: 2026-12-26 01:24:54 +0100
 Version 1.3.1 is published on WordPress.org. A redesigned calculator, with lens-ring style controls and a visual crop preview, is being prototyped. Next: finish the prototype.
 
 Updated: 2026-12-26 00:04:19 +0100
-
-### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
-
-Version 1.0.1 is on the Chrome Web Store (unlisted) and the website, now with real video, is live in English and Spanish. Next: a WordPress group tries it, then the listing goes public.
-
-Updated: 2026-12-24 19:08:30 +0100
 
 ### [nilovelez.com](https://github.com/nilovelez/nilovelez)
 
