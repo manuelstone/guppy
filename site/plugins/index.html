@@ -50,6 +50,7 @@
       let info = {};          // plugin_information by slug
       let php = {};           // serve-happy answers by PHP version
       let wordpress = null;   // latest WordPress version
+      let releases = [];      // major WordPress versions and their release dates, the latest first
       let state = 'loading';  // loading, ready or failed
       let askedFor = null;    // slugs of the last request
       let askedAt = 0;
@@ -60,6 +61,15 @@
         return res.json();
       }
 
+      // Published by Guppy, which adds each new major version. The page works without it.
+      async function loadReleases() {
+        try {
+          const res = await fetch('../wordpress-releases.json', { cache: 'no-cache' });
+          if (!res.ok) return;
+          releases = (await res.json()).map((r) => ({ ...r, time: Date.parse(r.date) / 1000 }));
+        } catch { /* keep the last good data, if any */ }
+      }
+
       // One request for every plugin, one for the latest WordPress and one for each PHP version in use.
       async function askWordPress() {
         const slugs = plugins.map((p) => p.wporg_slug).filter(Boolean).sort().join(',');
@@ -67,10 +77,12 @@
         askedFor = slugs;
         askedAt = Date.now();
         if (!slugs) { state = 'ready'; return render(); }
+        const releasesAsked = loadReleases();
         try {
           const query = new URLSearchParams({ action: 'plugin_information', 'request[slugs]': slugs });
           for (const f of ['sections', 'versions', 'screenshots', 'contributors', 'banners', 'icons', 'tags']) query.set(`request[fields][${f}]`, '0');
           const answer = await getJson(`plugins/info/1.2/?${query}`);
+          await releasesAsked;
           if (slugs !== askedFor) return;
           info = answer;
           state = 'ready';
@@ -164,6 +176,24 @@
         return article;
       }
 
+      function band(r) {
+        const date = new Date(r.time * 1000).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+        return el('p', 'release', `WordPress ${r.version}, ${date}`);
+      }
+
+      // The rows, with a band for each WordPress release between the plugins updated after and before it:
+      // always the latest one, and the older ones that came out after the last update of some plugin.
+      function withReleases(visible, updated) {
+        const dates = visible.map(updated).filter(Boolean);
+        const pending = dates.length ? releases.filter((r, i) => i === 0 || r.time > Math.min(...dates)) : [];
+        const items = [];
+        for (const p of visible) {
+          while (pending.length && updated(p) < pending[0].time) items.push(band(pending.shift()));
+          items.push(row(p));
+        }
+        return [...items, ...pending.map(band)];
+      }
+
       function render() {
         const q = $('q').value.trim().toLowerCase();
         // Published plugins first, the most recently updated on top; then the rest, in alphabetical order.
@@ -171,7 +201,7 @@
         const visible = plugins
           .filter((p) => matches(p, q))
           .sort((a, b) => !!b.wporg_slug - !!a.wporg_slug || updated(b) - updated(a) || a.title.localeCompare(b.title));
-        $('items').replaceChildren(...visible.map(row));
+        $('items').replaceChildren(...withReleases(visible, updated));
         if (!visible.length && plugins.length) $('items').append(el('p', 'empty', 'No plugin matches.'));
         if (state === 'ready' && askedAt) $('stamp').textContent = `Checked ${ago(askedAt / 1000)}`;
       }

@@ -1,4 +1,5 @@
 # Regenerates site/projects.json and site/projects.md from projects/*.json,
+# adds the new major WordPress version to site/wordpress-releases.json if there is one,
 # commits them if they changed and deploys site/ to GitHub Pages.
 # See docs/status-contract.md.
 
@@ -50,7 +51,8 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3 4 5; do
             node scripts/generate.mjs
-            git add site/projects.json site/projects.md
+            node scripts/wordpress-releases.mjs
+            git add site/projects.json site/projects.md site/wordpress-releases.json
             if git diff --cached --quiet; then
               echo "No changes in generated files."
               exit 0

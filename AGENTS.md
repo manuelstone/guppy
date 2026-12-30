@@ -27,6 +27,7 @@ projects/<id>.json                ← public status summary of each project
 projects/BACKLOG.md               ← project ideas not yet decided
 scripts/validate-status.mjs       ← validates a status file; shared by Guppy and the project sync action
 scripts/generate.mjs              ← validates projects/*.json and generates the site indexes
+scripts/wordpress-releases.mjs    ← adds each new major WordPress version to site/wordpress-releases.json
 scripts/sync-status.mjs           ← run by each project's sync action to write its status here
 site/                             ← public site, deployed to GitHub Pages (icons in site/icons/)
 assets/guppi.png                  ← source image for the site icons (GUPPI, from the Bobiverse books); not published
@@ -52,7 +53,7 @@ Public endpoints: https://guppy.manolito.com.es/ (see "Endpoints" in the contrac
 | `guppy/STATUS.md` in each project repo | Extended status and work log. Never synced. | The agent working on that project |
 | `guppy/STATUS.json` in each project repo | Public summary, as defined in the contract. **Source of truth for Guppy.** | The agent working on that project |
 | `projects/<id>.json` here | Copy of the project's `guppy/STATUS.json` | The project's Guppy sync action. By hand only for projects without a repo |
-| `site/projects.json`, `site/projects.md` here | Generated indexes | The `Publish site` action. **Never edit them by hand.** |
+| `site/projects.json`, `site/projects.md`, `site/wordpress-releases.json` here | Generated indexes and WordPress release dates | The `Publish site` action. **Never edit them by hand.** |
 
 In each project, **everything Guppy-related lives in the `guppy/` directory** at the repo root, so it does not mix with the project's own files. Each project's `CHANGELOG.md`, if it exists, is for users and is **not** used as a work log.
 

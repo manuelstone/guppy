@@ -167,7 +167,7 @@ Everything public lives in `site/` in the Guppy repo and is deployed to GitHub P
 | File | Maintained | Content |
 |---|---|---|
 | `site/index.html` | By hand | Dashboard, the home page: a static page that reads `projects.json` in the browser, so it never needs regenerating. By default it shows every project except archived ones. |
-| `site/plugins/index.html` | By hand | Plugins: the projects whose `type` is `wordpress-plugin`, except archived ones. For those with a `wporg_slug`, the browser asks the WordPress.org API for their version, rating, active installs, last update, tested version and required PHP. |
+| `site/plugins/index.html` | By hand | Plugins: the projects whose `type` is `wordpress-plugin`, except archived ones. For those with a `wporg_slug`, the browser asks the WordPress.org API for their version, rating, active installs, last update, tested version and required PHP. Bands with the major WordPress releases separate the plugins updated after and before each one. |
 | `site/about/index.html` | By hand | About page: links to the published pages and files. |
 | `site/projects/index.html` | By hand | Redirect to the dashboard, which used to live at `/projects/`. |
 | `site/guppy.css` | By hand | Styles shared by every page. |
@@ -175,6 +175,7 @@ Everything public lives in `site/` in the Guppy repo and is deployed to GitHub P
 | `site/index.json` | By hand | API entry point: lists the pages and the available endpoints. |
 | `site/projects.json` | Generated | All project statuses. Nobody edits it by hand. |
 | `site/projects.md` | Generated | The same data for humans and agents. Nobody edits it by hand. |
+| `site/wordpress-releases.json` | Generated | Release date of every major WordPress version, for the plugins page. The `Publish site` action adds each new version the first time it runs after the release, so it can lag behind. Nobody edits it by hand. |
 
 `site/` leaves room for Guppy to publish other things later, each with its own files next to these.
 
