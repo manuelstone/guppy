@@ -1,14 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2026-12-29 00:56:04 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-01 17:29:30 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
-Waiting for the WordPress.org Plugins team to review version 1.0.0 again, uploaded on 2026-12-28 with the changes from their first review. Next: publish it in the plugin directory.
+Waiting for the WordPress.org Plugins team to review version 1.0.0, after answering their question about Gravatar on 2027-01-01. Next: publish it in the plugin directory.
 
-Updated: 2026-12-28 23:22:21 +0100
+Updated: 2027-01-01 18:01:16 +0100
 
 ## Active
 
