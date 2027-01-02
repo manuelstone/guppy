@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02 15:45:09 +0000",
-  "generated_unix": 1798904709,
+  "generated": "2027-01-02 16:33:11 +0000",
+  "generated_unix": 1798907591,
   "projects": [
     {
       "id": "nilovelez-apsc-crop",
@@ -187,9 +187,9 @@
       "title": "Potato Signage",
       "description": "Turns an old Android tablet into a screen you can push images and HTML to over your local network.",
       "status": "active",
-      "status_text": "The Android app receives playlists over the local network and plays them full screen, tested on emulators. Next comes testing on a real tablet and the first signed APK.",
-      "last_update": "2027-01-02 14:17:20 +0100",
-      "last_update_unix": 1798895840,
+      "status_text": "The Android app works on a real tablet, which shows photos sent over Wi-Fi. A 24-hour playback test is running. Next come the README and the signed APK.",
+      "last_update": "2027-01-02 17:31:53 +0100",
+      "last_update_unix": 1798907513,
       "url": "https://github.com/nilovelez/potato-signage",
       "status_url": "https://raw.githubusercontent.com/nilovelez/potato-signage/main/guppy/STATUS.md",
       "icon": "https://raw.githubusercontent.com/nilovelez/potato-signage/main/guppy/icon.png"

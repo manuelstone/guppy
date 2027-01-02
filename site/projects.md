@@ -1,20 +1,20 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-02 15:45:09 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-02 16:33:11 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
+
+### [Potato Signage](https://github.com/nilovelez/potato-signage)
+
+The Android app works on a real tablet, which shows photos sent over Wi-Fi. A 24-hour playback test is running. Next come the README and the signed APK.
+
+Updated: 2027-01-02 17:31:53 +0100
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
 Version 1.0.0 is live in the WordPress.org plugin directory since 2027-01-02, with its Live Preview. Next: test it in the WordCamp.org sandbox, then make it a community plugin.
 
 Updated: 2027-01-02 16:43:55 +0100
-
-### [Potato Signage](https://github.com/nilovelez/potato-signage)
-
-The Android app receives playlists over the local network and plays them full screen, tested on emulators. Next comes testing on a real tablet and the first signed APK.
-
-Updated: 2027-01-02 14:17:20 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
