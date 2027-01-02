@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-01 17:29:30 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-02 11:33:13 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Blocked
 
@@ -65,6 +65,14 @@ Updated: 2026-11-04 15:57:24 +0100
 LadyQR 1.2.0 is published on GitHub. The press kit has its BrandScript and development moved to a Mac with a regenerable test environment. Next: the backlog, such as the encoder as a library.
 
 Updated: 2026-11-04 09:36:14 +0100
+
+## Planned
+
+### [Potato Signage](https://github.com/nilovelez/potato-signage)
+
+The project is defined and no code has been written yet. Next comes the work plan for phase 1, the Android app that receives and displays playlists.
+
+Updated: 2027-01-02 12:32:27 +0100
 
 ## Inactive
 

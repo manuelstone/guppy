@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01 17:29:30 +0000",
-  "generated_unix": 1798824570,
+  "generated": "2027-01-02 11:33:13 +0000",
+  "generated_unix": 1798889593,
   "projects": [
     {
       "id": "nilovelez-apsc-crop",
@@ -179,6 +179,18 @@
       "last_update_unix": 1798141950,
       "url": "https://github.com/nilovelez/pixi16",
       "status_url": "https://raw.githubusercontent.com/nilovelez/pixi16/main/guppy/STATUS.md",
+      "icon": null
+    },
+    {
+      "id": "nilovelez-potato-signage",
+      "title": "Potato Signage",
+      "description": "Turns an old Android tablet into a screen you can push images and HTML to over your local network.",
+      "status": "planned",
+      "status_text": "The project is defined and no code has been written yet. Next comes the work plan for phase 1, the Android app that receives and displays playlists.",
+      "last_update": "2027-01-02 12:32:27 +0100",
+      "last_update_unix": 1798889547,
+      "url": "https://github.com/nilovelez/potato-signage",
+      "status_url": "https://raw.githubusercontent.com/nilovelez/potato-signage/main/guppy/STATUS.md",
       "icon": null
     },
     {
