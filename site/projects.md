@@ -1,16 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-02 11:36:01 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-02 11:56:47 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
-## Blocked
+## Active
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
-Waiting for the WordPress.org Plugins team to review version 1.0.0, after answering their question about Gravatar on 2027-01-01. Next: publish it in the plugin directory.
+Version 1.0.0 was published in the WordPress.org plugin directory on 2027-01-02. Next: test it from the directory and in the WordCamp.org sandbox, then make it a community plugin.
 
-Updated: 2027-01-01 18:01:16 +0100
-
-## Active
+Updated: 2027-01-02 12:54:08 +0100
 
 ### [Huddle Recorder for Slack](https://github.com/nilovelez/slack-recorder)
 
