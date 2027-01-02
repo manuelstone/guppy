@@ -3,9 +3,9 @@
   "title": "Potato Signage",
   "description": "Turns an old Android tablet into a screen you can push images and HTML to over your local network.",
   "status": "active",
-  "status_text": "The development environment is ready and a minimal Android app runs on emulators with Android 8 and 10. Next comes the HTTP server and the connection screen.",
-  "last_update": "2027-01-02 13:14:37 +0100",
-  "last_update_unix": 1798892077,
+  "status_text": "The Android app already receives and stores playlists over the local network, tested on emulators. Next comes full-screen playback, and then testing on a real tablet.",
+  "last_update": "2027-01-02 13:34:03 +0100",
+  "last_update_unix": 1798893243,
   "url": "https://github.com/nilovelez/potato-signage",
   "status_url": "https://raw.githubusercontent.com/nilovelez/potato-signage/main/guppy/STATUS.md",
   "icon": "https://raw.githubusercontent.com/nilovelez/potato-signage/main/guppy/icon.png"
