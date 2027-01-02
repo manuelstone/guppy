@@ -1,6 +1,6 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-02 14:05:52 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-02 15:45:09 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
 
@@ -8,7 +8,7 @@ Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](ht
 
 Version 1.0.0 is live in the WordPress.org plugin directory since 2027-01-02, with its Live Preview. Next: test it in the WordCamp.org sandbox, then make it a community plugin.
 
-Updated: 2027-01-02 15:05:14 +0100
+Updated: 2027-01-02 16:43:55 +0100
 
 ### [Potato Signage](https://github.com/nilovelez/potato-signage)
 
