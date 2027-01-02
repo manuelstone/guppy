@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-02 11:33:13 +0000",
-  "generated_unix": 1798889593,
+  "generated": "2027-01-02 11:36:01 +0000",
+  "generated_unix": 1798889761,
   "projects": [
     {
       "id": "nilovelez-apsc-crop",
@@ -191,7 +191,7 @@
       "last_update_unix": 1798889547,
       "url": "https://github.com/nilovelez/potato-signage",
       "status_url": "https://raw.githubusercontent.com/nilovelez/potato-signage/main/guppy/STATUS.md",
-      "icon": null
+      "icon": "https://raw.githubusercontent.com/nilovelez/potato-signage/main/guppy/icon.png"
     },
     {
       "id": "nilovelez-quevedo",
