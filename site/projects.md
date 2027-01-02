@@ -1,14 +1,14 @@
 # Projects
 
-Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-02 12:43:07 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
+Status of Nilo Vélez's projects, generated from `projects/*.json` in [Guppy](https://github.com/manuelstone/guppy) on 2027-01-02 13:50:29 +0000. Do not edit by hand. Also available as [projects.json](projects.json).
 
 ## Active
 
 ### [Potato Signage](https://github.com/nilovelez/potato-signage)
 
-The Android app already receives and stores playlists over the local network, tested on emulators. Next comes full-screen playback, and then testing on a real tablet.
+The Android app receives playlists over the local network and plays them full screen, tested on emulators. Next comes testing on a real tablet and the first signed APK.
 
-Updated: 2027-01-02 13:34:03 +0100
+Updated: 2027-01-02 14:17:20 +0100
 
 ### [Event Badge Designer](https://github.com/nilovelez/event-badge-designer)
 
